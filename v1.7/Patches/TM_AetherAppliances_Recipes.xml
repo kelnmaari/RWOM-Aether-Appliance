@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+  <!-- Mirror every vanilla and modded recipe targeting vanilla electric workbenches onto Aether equivalents -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[recipeUsers/li='ElectricSmithy' and not(recipeUsers/li='TM_AA_Smithy')]/recipeUsers</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/RecipeDef[recipeUsers/li='ElectricSmithy' and not(recipeUsers/li='TM_AA_Smithy')]/recipeUsers</xpath>
+      <value>
+        <li>TM_AA_Smithy</li>
+      </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[recipeUsers/li='ElectricStove' and not(recipeUsers/li='TM_AA_Stove')]/recipeUsers</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/RecipeDef[recipeUsers/li='ElectricStove' and not(recipeUsers/li='TM_AA_Stove')]/recipeUsers</xpath>
+      <value>
+        <li>TM_AA_Stove</li>
+      </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[recipeUsers/li='ElectricSmelter' and not(recipeUsers/li='TM_AA_Smelter')]/recipeUsers</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/RecipeDef[recipeUsers/li='ElectricSmelter' and not(recipeUsers/li='TM_AA_Smelter')]/recipeUsers</xpath>
+      <value>
+        <li>TM_AA_Smelter</li>
+      </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[recipeUsers/li='TableMachining' and not(recipeUsers/li='TM_AA_MachiningTable')]/recipeUsers</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/RecipeDef[recipeUsers/li='TableMachining' and not(recipeUsers/li='TM_AA_MachiningTable')]/recipeUsers</xpath>
+      <value>
+        <li>TM_AA_MachiningTable</li>
+      </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[recipeUsers/li='ElectricCrematorium' and not(recipeUsers/li='TM_AA_Crematorium')]/recipeUsers</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/RecipeDef[recipeUsers/li='ElectricCrematorium' and not(recipeUsers/li='TM_AA_Crematorium')]/recipeUsers</xpath>
+      <value>
+        <li>TM_AA_Crematorium</li>
+      </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[recipeUsers/li='BiofuelRefinery' and not(recipeUsers/li='TM_AA_Refinery')]/recipeUsers</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/RecipeDef[recipeUsers/li='BiofuelRefinery' and not(recipeUsers/li='TM_AA_Refinery')]/recipeUsers</xpath>
+      <value>
+        <li>TM_AA_Refinery</li>
+      </value>
+    </match>
+  </Operation>
+
+  <!-- Also mirror ThingDefs whose recipeMaker lists vanilla electric workbenches -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[recipeMaker/recipeUsers/li='ElectricSmithy' and not(recipeMaker/recipeUsers/li='TM_AA_Smithy')]/recipeMaker/recipeUsers</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[recipeMaker/recipeUsers/li='ElectricSmithy' and not(recipeMaker/recipeUsers/li='TM_AA_Smithy')]/recipeMaker/recipeUsers</xpath>
+      <value>
+        <li>TM_AA_Smithy</li>
+      </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[recipeMaker/recipeUsers/li='TableMachining' and not(recipeMaker/recipeUsers/li='TM_AA_MachiningTable')]/recipeMaker/recipeUsers</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[recipeMaker/recipeUsers/li='TableMachining' and not(recipeMaker/recipeUsers/li='TM_AA_MachiningTable')]/recipeMaker/recipeUsers</xpath>
+      <value>
+        <li>TM_AA_MachiningTable</li>
+      </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[recipeMaker/recipeUsers/li='BiofuelRefinery' and not(recipeMaker/recipeUsers/li='TM_AA_Refinery')]/recipeMaker/recipeUsers</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[recipeMaker/recipeUsers/li='BiofuelRefinery' and not(recipeMaker/recipeUsers/li='TM_AA_Refinery')]/recipeMaker/recipeUsers</xpath>
+      <value>
+        <li>TM_AA_Refinery</li>
+      </value>
+    </match>
+  </Operation>
+</Patch>

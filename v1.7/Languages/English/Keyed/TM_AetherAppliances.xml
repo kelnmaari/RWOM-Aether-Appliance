@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_AA_Inspect>Aether: {0} | {1} ({2}/{3})&#10;{4}</TM_AA_Inspect>
+  <TM_AA_Status_Active>Pressurized (Solar-flare immune)</TM_AA_Status_Active>
+  <TM_AA_Status_Unpressurized>No Aether pressure</TM_AA_Status_Unpressurized>
+  <TM_AA_Status_Off>Switched off</TM_AA_Status_Off>
+  <TM_AA_Status_Disabled>Aether Flow disabled</TM_AA_Status_Disabled>
+  <TM_AA_Imp_Pure>Pure Mana: 100% efficiency, normal drain.</TM_AA_Imp_Pure>
+  <TM_AA_Imp_Anima>Anima Grace: 110% efficiency, -15% drain, soothing aura.</TM_AA_Imp_Anima>
+  <TM_AA_Imp_Wild>Wild Surge: 135% efficiency, +25% drain, overload/spark risk.</TM_AA_Imp_Wild>
+  <TM_AA_Imp_Necrotic>Necrotic Miasma: 85% efficiency, +10% drain, leaks miasma.</TM_AA_Imp_Necrotic>
+  <TM_AA_Imp_NecroticCrem>Necrotic Miasma: 140% cremation speed, +10% drain, leaks miasma.</TM_AA_Imp_NecroticCrem>
+  <TM_AA_Imp_Void>Void Haze: 115% efficiency, +20% drain, leaks void haze.</TM_AA_Imp_Void>
+</LanguageData>

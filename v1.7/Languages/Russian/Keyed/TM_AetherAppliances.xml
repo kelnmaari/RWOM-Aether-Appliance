@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_AA_Inspect>Эфир: {0} | {1} ({2}/{3})&#10;{4}</TM_AA_Inspect>
+  <TM_AA_Status_Active>Под давлением (иммунитет к вспышкам)</TM_AA_Status_Active>
+  <TM_AA_Status_Unpressurized>Нет давления эфира</TM_AA_Status_Unpressurized>
+  <TM_AA_Status_Off>Выключено</TM_AA_Status_Off>
+  <TM_AA_Status_Disabled>Система Aether Flow отключена</TM_AA_Status_Disabled>
+  <TM_AA_Imp_Pure>Чистая мана: 100% эффективность, обычный расход.</TM_AA_Imp_Pure>
+  <TM_AA_Imp_Anima>Благодать Анимы: 110% эффективность, -15% расход, чистая аура.</TM_AA_Imp_Anima>
+  <TM_AA_Imp_Wild>Дикий всплеск: 135% эффективность, +25% расход, риск перегрузки.</TM_AA_Imp_Wild>
+  <TM_AA_Imp_Necrotic>Некротические миазмы: 85% эффективность, +10% расход, утечка миазм.</TM_AA_Imp_Necrotic>
+  <TM_AA_Imp_NecroticCrem>Некротические миазмы: 140% скорость кремации, +10% расход, утечка миазм.</TM_AA_Imp_NecroticCrem>
+  <TM_AA_Imp_Void>Дымка Пустоты: 115% эффективность, +20% расход, утечка дымки.</TM_AA_Imp_Void>
+</LanguageData>

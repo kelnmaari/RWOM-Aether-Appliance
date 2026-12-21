@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>RWoM: Aether Appliances</name>
+  <author>HUGINN (RWoM original author: Torann)</author>
+  <packageId>huginn.rwom.aetherappliances</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modVersion>1.7.2.0</modVersion>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>Torann.ARimworldOfMagic</packageId>
+      <displayName>A RimWorld of Magic: Aetheric</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3823345404</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>huginn.rwom.core</li>
+    <li>Torann.ARimworldOfMagic</li>
+  </loadAfter>
+  <description>Aether-powered analogues of vanilla RimWorld electrical workbenches, lighting, climate control, and an Aether Generator that converts pressurized Aether pipe networks into electricity.
+
+FEATURES
+- Solar-flare and EMP immune Aether appliances fed directly by RWoM pressurized Aether pipes (or a gentle ambient trickle when unpiped).
+- Full vanilla workbench recipe parity (including modded recipes that target Electric Smithy, Electric Stove, Electric Smelter, Machining Table, Biofuel Refinery, or Electric Crematorium).
+- Aether Generator (2x2) converting piped Aether directly into colony electricity.
+- Impurity reactions: Pure Mana (baseline), Anima Grace (+efficiency, reduced drain), Wild Surge (high boost with overload/discharge risk), Necrotic Miasma (slower except faster cremation, leaks miasma), Void Haze (+output, leaks dread haze).
+- Respects RWoM's enableAetherFlow setting and highlights connected Aether conduits when selected.
+
+Requires A RimWorld of Magic: Aetheric with the IAetherPipeConsumer API.</description>
+</ModMetaData>
