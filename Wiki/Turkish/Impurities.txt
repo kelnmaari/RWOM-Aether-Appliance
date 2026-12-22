@@ -1,0 +1,25 @@
+ID: rwom_aa_impurities
+Title: Öz Safsızlık Tepkimeleri
+Description: Saf Mana, Anima Lütfu, Vahşi Eter, Nekrotik Miazma ve Hiçlik Sisinin Eter Cihazlarını nasıl değiştirdiği.
+
+ENDTAGS
+
+#Çözünmüş Eter öz safsızlıkları cihaz verimliliğini, tüketimi, parıltı rengini ve ortam yan etkilerini değiştirir:#
+
+#Saf Mana: Verimlilik %100, Krematoryum %100, Tüketim %100. Temel (1200 W jeneratör), salınım veya aşırı yük riski yok.#
+
+#Anima Lütfu: Verimlilik %110, Krematoryum %105, Tüketim %85. Daha düşük tüketimle artırılmış verimlilik ve hafif Anima salınımı (0.02/nabız).#
+
+#Vahşi Eter: Verimlilik %135, Krematoryum %135, Tüketim %125. En güçlü takviye, nabız başına %8 aşırı yük ihtimali, Vahşi salınım (0.025/nabız).#
+
+#Nekrotik Miazma: Verimlilik %85, Krematoryum %140, Tüketim %110. Standart tezgâhlar daha yavaş ama en hızlı yakma (+%40), miazma sızıntısı (0.035/nabız).#
+
+#Hiçlik Sisi: Verimlilik %115, Krematoryum %120, Tüketim %120. Yüksek çıkış ve tüketim, Hiçlik Sisi sızıntısı (0.035/nabız).#
+
+@TM_ManaCrystal_Pure@
+@TM_ManaCrystal_Anima@
+@TM_ManaCrystal_Wild@
+@TM_ManaCrystal_Necrotic@
+@TM_ManaCrystal_Void@
+
+~rwom_aa_overview~

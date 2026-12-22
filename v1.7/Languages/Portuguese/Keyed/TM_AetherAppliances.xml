@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_AA_Inspect>Éter: {0} | {1} ({2}/{3})&#10;{4}</TM_AA_Inspect>
+  <TM_AA_Status_Active>Pressurizado (Imune a erupções solares)</TM_AA_Status_Active>
+  <TM_AA_Status_Unpressurized>Sem pressão de Éter</TM_AA_Status_Unpressurized>
+  <TM_AA_Status_Off>Desligado</TM_AA_Status_Off>
+  <TM_AA_Status_Disabled>Fluxo de Éter desativado</TM_AA_Status_Disabled>
+  <TM_AA_Imp_Pure>Mana Puro: 100% eficiência, consumo normal.</TM_AA_Imp_Pure>
+  <TM_AA_Imp_Anima>Graça de Anima: 110% eficiência, -15% consumo, aura apaziguadora.</TM_AA_Imp_Anima>
+  <TM_AA_Imp_Wild>Surto Selvagem: 135% eficiência, +25% consumo, risco de sobrecarga/faíscas.</TM_AA_Imp_Wild>
+  <TM_AA_Imp_Necrotic>Miasma Necrótico: 85% eficiência, +10% consumo, liberta miasma.</TM_AA_Imp_Necrotic>
+  <TM_AA_Imp_NecroticCrem>Miasma Necrótico: 140% velocidade de cremação, +10% consumo, liberta miasma.</TM_AA_Imp_NecroticCrem>
+  <TM_AA_Imp_Void>Névoa do Vazio: 115% eficiência, +20% consumo, liberta névoa do vazio.</TM_AA_Imp_Void>
+</LanguageData>

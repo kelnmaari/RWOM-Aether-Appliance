@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AA_Codex_Overview.label>エーテル駆動機器</TM_AA_Codex_Overview.label>
+  <TM_AA_Codex_Overview.text>RWoM の加圧エーテル導管で直接稼働する、太陽フレアおよび EMP 完全耐性のバニラ電気機器代替品 21 種。</TM_AA_Codex_Overview.text>
+  <TM_AA_Codex_Overview.points.0.text>RWoM エーテル導管に直接接続できます（未接続時も環境エーテルをわずかに吸収）。enableAetherFlow 設定に従います。</TM_AA_Codex_Overview.points.0.text>
+  <TM_AA_Codex_Overview.points.1.text>作業台はバニラの全レシピ（他 Mod がバニラ電気作業台に追加したレシピを含む）を完全に引き継ぎます。</TM_AA_Codex_Overview.points.1.text>
+  <TM_AA_Codex_Overview.points.2.text>エーテル発電機（2×2）：導管のエーテルを純粋マナ時に 1200 W の電力へ直接変換します。</TM_AA_Codex_Overview.points.2.text>
+  <TM_AA_Codex_Overview.table.caption>機器リファレンス</TM_AA_Codex_Overview.table.caption>
+  <TM_AA_Codex_Overview.table.header.0>建築物</TM_AA_Codex_Overview.table.header.0>
+  <TM_AA_Codex_Overview.table.header.1>分類</TM_AA_Codex_Overview.table.header.1>
+  <TM_AA_Codex_Overview.table.header.2>バッファ</TM_AA_Codex_Overview.table.header.2>
+  <TM_AA_Codex_Overview.table.header.3>消費/秒</TM_AA_Codex_Overview.table.header.3>
+  <TM_AA_Codex_Overview.table.rows.0.cells.0.text>エーテル鍛冶台</TM_AA_Codex_Overview.table.rows.0.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.0.cells.1.text>作業台</TM_AA_Codex_Overview.table.rows.0.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.1.cells.0.text>エーテルコンロ</TM_AA_Codex_Overview.table.rows.1.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.1.cells.1.text>作業台</TM_AA_Codex_Overview.table.rows.1.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.2.cells.0.text>エーテル溶鉱炉</TM_AA_Codex_Overview.table.rows.2.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.2.cells.1.text>作業台</TM_AA_Codex_Overview.table.rows.2.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.3.cells.0.text>エーテル精密作業台</TM_AA_Codex_Overview.table.rows.3.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.3.cells.1.text>作業台</TM_AA_Codex_Overview.table.rows.3.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.4.cells.0.text>エーテル火葬場</TM_AA_Codex_Overview.table.rows.4.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.4.cells.1.text>作業台</TM_AA_Codex_Overview.table.rows.4.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.5.cells.0.text>エーテル精製所</TM_AA_Codex_Overview.table.rows.5.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.5.cells.1.text>作業台</TM_AA_Codex_Overview.table.rows.5.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.6.cells.0.text>エーテルコンポーネント作業台</TM_AA_Codex_Overview.table.rows.6.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.6.cells.1.text>高度</TM_AA_Codex_Overview.table.rows.6.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.7.cells.0.text>エーテルハイテク研究卓</TM_AA_Codex_Overview.table.rows.7.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.7.cells.1.text>研究</TM_AA_Codex_Overview.table.rows.7.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.8.cells.0.text>エーテルマルチアナライザー (+10%)</TM_AA_Codex_Overview.table.rows.8.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.8.cells.1.text>研究</TM_AA_Codex_Overview.table.rows.8.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.9.cells.0.text>エーテルランプ</TM_AA_Codex_Overview.table.rows.9.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.9.cells.1.text>照明</TM_AA_Codex_Overview.table.rows.9.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.10.cells.0.text>エーテル壁掛けランプ</TM_AA_Codex_Overview.table.rows.10.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.10.cells.1.text>照明</TM_AA_Codex_Overview.table.rows.10.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.11.cells.0.text>エーテル投光器</TM_AA_Codex_Overview.table.rows.11.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.11.cells.1.text>照明</TM_AA_Codex_Overview.table.rows.11.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.12.cells.0.text>エーテル太陽灯</TM_AA_Codex_Overview.table.rows.12.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.12.cells.1.text>照明</TM_AA_Codex_Overview.table.rows.12.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.13.cells.0.text>エーテルヒーター</TM_AA_Codex_Overview.table.rows.13.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.13.cells.1.text>空調</TM_AA_Codex_Overview.table.rows.13.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.14.cells.0.text>エーテルクーラー</TM_AA_Codex_Overview.table.rows.14.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.14.cells.1.text>空調</TM_AA_Codex_Overview.table.rows.14.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.15.cells.0.text>エーテル発電機 (1200 W)</TM_AA_Codex_Overview.table.rows.15.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.15.cells.1.text>発電</TM_AA_Codex_Overview.table.rows.15.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.16.cells.0.text>瞑想の宝珠</TM_AA_Codex_Overview.table.rows.16.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.16.cells.1.text>娯楽</TM_AA_Codex_Overview.table.rows.16.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.17.cells.0.text>エーテル地中スキャナー</TM_AA_Codex_Overview.table.rows.17.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.17.cells.1.text>スキャナ</TM_AA_Codex_Overview.table.rows.17.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.18.cells.0.text>エーテル長距離鉱物スキャナー</TM_AA_Codex_Overview.table.rows.18.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.18.cells.1.text>スキャナ</TM_AA_Codex_Overview.table.rows.18.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.19.cells.0.text>エーテル深部ドリル</TM_AA_Codex_Overview.table.rows.19.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.19.cells.1.text>採掘</TM_AA_Codex_Overview.table.rows.19.cells.1.text>
+  <TM_AA_Codex_Overview.tip>Royalty 導入時は、エーテル宇宙船着陸ビーコンが太陽フレア中でも友好的な宇宙船を誘導します（バッファ 20、消費 0.03/秒）。</TM_AA_Codex_Overview.tip>
+
+  <TM_AA_Codex_Impurities.label>属性不純物の反応</TM_AA_Codex_Impurities.label>
+  <TM_AA_Codex_Impurities.text>接続導管を流れるエーテル属性によって、機器の効率、消費量、発光色、環境への放出物が変化します。</TM_AA_Codex_Impurities.text>
+  <TM_AA_Codex_Impurities.table.caption>不純物補正値</TM_AA_Codex_Impurities.table.caption>
+  <TM_AA_Codex_Impurities.table.header.0>属性</TM_AA_Codex_Impurities.table.header.0>
+  <TM_AA_Codex_Impurities.table.header.1>効率</TM_AA_Codex_Impurities.table.header.1>
+  <TM_AA_Codex_Impurities.table.header.2>火葬場</TM_AA_Codex_Impurities.table.header.2>
+  <TM_AA_Codex_Impurities.table.header.3>消費</TM_AA_Codex_Impurities.table.header.3>
+  <TM_AA_Codex_Impurities.table.header.4>副作用</TM_AA_Codex_Impurities.table.header.4>
+  <TM_AA_Codex_Impurities.table.rows.0.cells.0.text>純粋マナ</TM_AA_Codex_Impurities.table.rows.0.cells.0.text>
+  <TM_AA_Codex_Impurities.table.rows.0.cells.4.text>基準（1200 W）、放出・過負荷なし</TM_AA_Codex_Impurities.table.rows.0.cells.4.text>
+  <TM_AA_Codex_Impurities.table.rows.1.cells.0.text>アニマの恩寵</TM_AA_Codex_Impurities.table.rows.1.cells.0.text>
+  <TM_AA_Codex_Impurities.table.rows.1.cells.4.text>高効率・低消費、0.02/パルスのアニマ放出</TM_AA_Codex_Impurities.table.rows.1.cells.4.text>
+  <TM_AA_Codex_Impurities.table.rows.2.cells.0.text>野生エーテル</TM_AA_Codex_Impurities.table.rows.2.cells.0.text>
+  <TM_AA_Codex_Impurities.table.rows.2.cells.4.text>パルス毎に 8% の過負荷危険、0.025/パルスの野生放出</TM_AA_Codex_Impurities.table.rows.2.cells.4.text>
+  <TM_AA_Codex_Impurities.table.rows.3.cells.0.text>死霊瘴気</TM_AA_Codex_Impurities.table.rows.3.cells.0.text>
+  <TM_AA_Codex_Impurities.table.rows.3.cells.4.text>最速火葬（+40%）、0.035/パルスの瘴気漏出</TM_AA_Codex_Impurities.table.rows.3.cells.4.text>
+  <TM_AA_Codex_Impurities.table.rows.4.cells.0.text>虚空霞</TM_AA_Codex_Impurities.table.rows.4.cells.0.text>
+  <TM_AA_Codex_Impurities.table.rows.4.cells.4.text>高出力・高消費、0.035/パルスの虚空漏出</TM_AA_Codex_Impurities.table.rows.4.cells.4.text>
+  <TM_AA_Codex_Impurities.tip>野生エーテルによる過負荷を避けて発電機に純粋マナを安定供給したい場合は、上流に濾過壁を配置して溶存不純物を除去してください。</TM_AA_Codex_Impurities.tip>
+</LanguageData>

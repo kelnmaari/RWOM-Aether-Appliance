@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_AA_Smithy.label>エーテル鍛冶台</TM_AA_Smithy.label>
+  <TM_AA_Smithy.description>電力の代わりに加圧エーテル導管で稼働する魔導鍛冶作業台。太陽フレアおよびEMPを無効化し、すべての鍛冶台レシピに対応します。</TM_AA_Smithy.description>
+  <TM_AA_Stove.label>エーテルコンロ</TM_AA_Stove.label>
+  <TM_AA_Stove.description>加圧エーテル導管から供給される4つのサファイア加熱リングを備えた清潔な魔導コンロ。太陽フレアを無効化し煙も出しません。電気コンロの全レシピに対応します。</TM_AA_Stove.description>
+  <TM_AA_Smelter.label>エーテル溶鉱炉</TM_AA_Smelter.label>
+  <TM_AA_Smelter.description>加圧エーテルで駆動する高出力の魔導るつぼ炉。太陽フレアを無効化し、スラグからの金属抽出や武器・衣服の溶融を行えます。</TM_AA_Smelter.description>
+  <TM_AA_MachiningTable.label>エーテル精密作業台</TM_AA_MachiningTable.label>
+  <TM_AA_MachiningTable.description>加圧エーテル導管で動く精密フライス加工・組立作業台。太陽フレアを無効化し、精密作業台の全レシピに対応します。</TM_AA_MachiningTable.description>
+  <TM_AA_Crematorium.label>エーテル火葬場</TM_AA_Crematorium.label>
+  <TM_AA_Crematorium.description>加圧エーテルで稼働する魔導焼却炉。太陽フレアを無効化し、死霊瘴気を供給すると処理速度が 40% 向上します。</TM_AA_Crematorium.description>
+  <TM_AA_Refinery.label>エーテル精製所</TM_AA_Refinery.label>
+  <TM_AA_Refinery.description>加圧エーテルを用いて木材や有機物から化学燃料を精製する魔導蒸留装置。太陽フレアを無効化します。</TM_AA_Refinery.description>
+  <TM_AA_StandingLamp.label>エーテルランプ</TM_AA_StandingLamp.label>
+  <TM_AA_StandingLamp.description>加圧エーテルで輝く洗練されたスレート鋼のランタン。太陽フレアを無効化し、不純物を含むエーテルを供給すると発光色が変化します。</TM_AA_StandingLamp.description>
+  <TM_AA_WallLamp.label>エーテル壁掛けランプ</TM_AA_WallLamp.label>
+  <TM_AA_WallLamp.description>電力を消費せず通路を照らす壁付け式サファイアエーテル燭台。太陽フレアを無効化します。</TM_AA_WallLamp.description>
+  <TM_AA_FloodLight.label>エーテル投光器</TM_AA_FloodLight.label>
+  <TM_AA_FloodLight.description>広い中庭や工房を照らす広角サファイア魔導投光器。太陽フレアを無効化します。</TM_AA_FloodLight.description>
+  <TM_AA_SunLamp.label>エーテル太陽灯</TM_AA_SunLamp.label>
+  <TM_AA_SunLamp.description>加圧エーテル導管で屋内作物の育成に十分な光量を放つ高出力サファイア発光機。太陽フレアを無効化し、夜間は自動で休止します。</TM_AA_SunLamp.description>
+  <TM_AA_Heater.label>エーテルヒーター</TM_AA_Heater.label>
+  <TM_AA_Heater.description>加圧エーテルをクリーンな輻射熱へ変換する暖房機器。太陽フレアとEMPを無効化し、効率は溶存するエーテル不純物に応じて変化します。</TM_AA_Heater.description>
+  <TM_AA_Cooler.label>エーテルクーラー</TM_AA_Cooler.label>
+  <TM_AA_Cooler.description>壁埋め込み式の加圧エーテル魔導熱交換器。片側を冷却し、背面へ排熱します。太陽フレアを無効化します。</TM_AA_Cooler.description>
+  <TM_AA_Generator.label>エーテル発電機</TM_AA_Generator.label>
+  <TM_AA_Generator.description>配管から送られる加圧エーテルを安定したコロニー電力（純粋マナ時 1200 W）へ直接変換します。出力は溶存不純物で変化し、アニマの恩寵は消費を抑えつつ出力を高め、野生エーテルは +35% の電力を生む代わりに過負荷の危険を伴います。</TM_AA_Generator.description>
+  <TM_AA_FabricationBench.label>エーテルコンポーネント作業台</TM_AA_FabricationBench.label>
+  <TM_AA_FabricationBench.description>加圧エーテルで駆動する二連関節の真鍮マニピュレータを備えた広幅の精密魔導組立作業台。太陽フレアとEMPを無効化し、コンポーネント作業台の全レシピに対応します。</TM_AA_FabricationBench.description>
+  <TM_AA_HiTechResearchBench.label>エーテルハイテク研究卓</TM_AA_HiTechResearchBench.label>
+  <TM_AA_HiTechResearchBench.description>光るエーテルディスプレイ、真鍮光学系、加圧試薬管を備えた魔導実験卓。太陽フレアを無効化し、通常のマルチアナライザーおよびエーテルマルチアナライザーの両方と接続できます。</TM_AA_HiTechResearchBench.description>
+  <TM_AA_MultiAnalyzer.label>エーテルマルチアナライザー</TM_AA_MultiAnalyzer.label>
+  <TM_AA_MultiAnalyzer.description>加圧エーテル導管で稼働するアストロラーベ環付きサファイアプリズム。太陽フレア発生中でも周囲の通常およびエーテルハイテク研究卓の研究速度を +10% 向上させます。</TM_AA_MultiAnalyzer.description>
+  <TM_AA_ShipLandingBeacon.label>エーテル宇宙船着陸ビーコン</TM_AA_ShipLandingBeacon.label>
+  <TM_AA_ShipLandingBeacon.description>加圧エーテル導管から明るいサファイア光標を投射する強化型着陸パッド標識。太陽フレア中でも友好的な宇宙船を着陸へ誘導します。</TM_AA_ShipLandingBeacon.description>
+  <TM_AA_PonderingOrb.label>瞑想の宝珠</TM_AA_PonderingOrb.label>
+  <TM_AA_PonderingOrb.description>小さな星光が渦巻く発光エーテル水晶球を戴く華麗なスレート鋼の爪台座。太陽フレア中でも入植者（近くのベッドの患者を含む）が宝珠を眺めて高い娯楽効果を得られます。</TM_AA_PonderingOrb.description>
+  <TM_AA_GroundPenetratingScanner.label>エーテル地中スキャナー</TM_AA_GroundPenetratingScanner.label>
+  <TM_AA_GroundPenetratingScanner.description>加圧エーテル導管で稼働するソナー強化型魔導アレイ。電力なしで地下深部の鉱床を探知し、太陽フレアを無効化します。</TM_AA_GroundPenetratingScanner.description>
+  <TM_AA_LongRangeMineralScanner.label>エーテル長距離鉱物スキャナー</TM_AA_LongRangeMineralScanner.label>
+  <TM_AA_LongRangeMineralScanner.description>加圧エーテル導管から供給を受ける傾斜水晶ディッシュアレイ。電力なしでワールドマップ上の遠方鉱床を探知し、太陽フレアを無効化します。</TM_AA_LongRangeMineralScanner.description>
+  <TM_AA_DeepDrill.label>エーテル深部ドリル</TM_AA_DeepDrill.label>
+  <TM_AA_DeepDrill.description>2本の加圧サファイアシリンダーを備えた三脚式採掘ドリル。電力なしで地下深部の鉱物を採掘し、太陽フレアを無効化します。</TM_AA_DeepDrill.description>
+</LanguageData>

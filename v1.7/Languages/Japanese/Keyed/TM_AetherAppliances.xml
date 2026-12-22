@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_AA_Inspect>エーテル: {0} | {1} ({2}/{3})&#10;{4}</TM_AA_Inspect>
+  <TM_AA_Status_Active>加圧中（太陽フレア無効）</TM_AA_Status_Active>
+  <TM_AA_Status_Unpressurized>エーテル圧なし</TM_AA_Status_Unpressurized>
+  <TM_AA_Status_Off>電源オフ</TM_AA_Status_Off>
+  <TM_AA_Status_Disabled>エーテル流システム無効</TM_AA_Status_Disabled>
+  <TM_AA_Imp_Pure>純粋マナ: 効率 100%、消費量通常。</TM_AA_Imp_Pure>
+  <TM_AA_Imp_Anima>アニマの恩寵: 効率 110%、消費 -15%、安らぎのオーラ。</TM_AA_Imp_Anima>
+  <TM_AA_Imp_Wild>野生エーテル: 効率 135%、消費 +25%、過負荷・スパーク発生の危険。</TM_AA_Imp_Wild>
+  <TM_AA_Imp_Necrotic>死霊瘴気: 効率 85%、消費 +10%、瘴気を漏出。</TM_AA_Imp_Necrotic>
+  <TM_AA_Imp_NecroticCrem>死霊瘴気: 火葬速度 140%、消費 +10%、瘴気を漏出。</TM_AA_Imp_NecroticCrem>
+  <TM_AA_Imp_Void>虚空霞: 効率 115%、消費 +20%、虚空霞を漏出。</TM_AA_Imp_Void>
+</LanguageData>

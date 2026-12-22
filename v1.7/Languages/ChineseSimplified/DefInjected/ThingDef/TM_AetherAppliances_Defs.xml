@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_AA_Smithy.label>以太锻造台</TM_AA_Smithy.label>
+  <TM_AA_Smithy.description>由加压以太管道而非电力驱动的奥术锻造台。无视太阳耀斑与电磁脉冲，支持全部锻造台配方。</TM_AA_Smithy.description>
+  <TM_AA_Stove.label>以太炉灶</TM_AA_Stove.label>
+  <TM_AA_Stove.description>配有四个蓝宝石加热圈的洁净奥术炉灶，由加压以太管道供能。无视太阳耀斑且不产生烟雾，支持全部电炉灶配方。</TM_AA_Stove.description>
+  <TM_AA_Smelter.label>以太熔炼炉</TM_AA_Smelter.label>
+  <TM_AA_Smelter.description>由加压以太驱动的高出力奥术坩埚熔炼炉。无视太阳耀斑，可从废钢渣提炼金属并熔炼武器或衣物。</TM_AA_Smelter.description>
+  <TM_AA_MachiningTable.label>以太机械加工台</TM_AA_MachiningTable.label>
+  <TM_AA_MachiningTable.description>使用加压以太导管运行的精密铣削与组装台。无视太阳耀斑，支持全部机械加工台配方。</TM_AA_MachiningTable.description>
+  <TM_AA_Crematorium.label>以太火化炉</TM_AA_Crematorium.label>
+  <TM_AA_Crematorium.description>由加压以太供能的奥术焚化炉。无视太阳耀斑；使用死灵瘴气供能时运转速度提升 40%。</TM_AA_Crematorium.description>
+  <TM_AA_Refinery.label>以太精炼厂</TM_AA_Refinery.label>
+  <TM_AA_Refinery.description>利用加压以太从木材或有机物中提炼化合燃料的奥术蒸馏装置。无视太阳耀斑。</TM_AA_Refinery.description>
+  <TM_AA_StandingLamp.label>以太立灯</TM_AA_StandingLamp.label>
+  <TM_AA_StandingLamp.description>依靠加压以太发光的精致板岩钢制立灯。无视太阳耀斑，接入含杂质以太时灯光颜色会发生变化。</TM_AA_StandingLamp.description>
+  <TM_AA_WallLamp.label>以太壁灯</TM_AA_WallLamp.label>
+  <TM_AA_WallLamp.description>无需消耗电力即可照亮走廊的壁挂式蓝宝石以太壁灯。无视太阳耀斑。</TM_AA_WallLamp.description>
+  <TM_AA_FloodLight.label>以太探照灯</TM_AA_FloodLight.label>
+  <TM_AA_FloodLight.description>可照亮大型庭院与工坊的广角蓝宝石奥术探照灯。无视太阳耀斑。</TM_AA_FloodLight.description>
+  <TM_AA_SunLamp.label>以太太阳灯</TM_AA_SunLamp.label>
+  <TM_AA_SunLamp.description>由加压以太管道供能的高强度蓝宝石光源，亮度足以支持室内作物生长。无视太阳耀斑，夜间自动休眠。</TM_AA_SunLamp.description>
+  <TM_AA_Heater.label>以太加热器</TM_AA_Heater.label>
+  <TM_AA_Heater.description>将加压以太转化为纯净辐射热的温控设备。无视太阳耀斑与电磁脉冲，效率随溶解的以太杂质变化。</TM_AA_Heater.description>
+  <TM_AA_Cooler.label>以太制冷机</TM_AA_Cooler.label>
+  <TM_AA_Cooler.description>嵌墙式加压以太奥术热交换器。向一侧输送冷气，同时从背面排出废热。无视太阳耀斑。</TM_AA_Cooler.description>
+  <TM_AA_Generator.label>以太发电机</TM_AA_Generator.label>
+  <TM_AA_Generator.description>将管道输送的加压以太直接转化为稳定的殖民地电力（纯净魔力下为 1200 W）。输出受溶解杂质影响——仙灵恩泽可提升功率并降低消耗，狂野以太可提供 +35% 电力但伴随过载风险。</TM_AA_Generator.description>
+  <TM_AA_FabricationBench.label>以太精密装配台</TM_AA_FabricationBench.label>
+  <TM_AA_FabricationBench.description>配备双关节黄铜机械臂的宽大精密奥术装配台，由加压以太驱动。无视太阳耀斑与电磁脉冲，支持全部精密装配台配方。</TM_AA_FabricationBench.description>
+  <TM_AA_HiTechResearchBench.label>以太高科技研究台</TM_AA_HiTechResearchBench.label>
+  <TM_AA_HiTechResearchBench.description>配备发光以太显示器、黄铜光学镜组与加压试剂管的奥术实验台。无视太阳耀斑，可连接原版及以太多元分析仪。</TM_AA_HiTechResearchBench.description>
+  <TM_AA_MultiAnalyzer.label>以太多元分析仪</TM_AA_MultiAnalyzer.label>
+  <TM_AA_MultiAnalyzer.description>由加压以太管道供能的星盘环绕蓝宝石棱镜。可使附近原版与以太高科技研究台的研究速度提升 +10%，即使在太阳耀斑期间亦如此。</TM_AA_MultiAnalyzer.description>
+  <TM_AA_ShipLandingBeacon.label>以太飞船降落信标</TM_AA_ShipLandingBeacon.label>
+  <TM_AA_ShipLandingBeacon.description>由加压以太管道驱动、投射明亮蓝宝石光束的加固降落坪标记。即使在太阳耀斑期间也能引导友方飞船降落。</TM_AA_ShipLandingBeacon.description>
+  <TM_AA_PonderingOrb.label>冥思晶球</TM_AA_PonderingOrb.label>
+  <TM_AA_PonderingOrb.description>雕饰精致的板岩钢爪底座，托举着一颗流转微缩星光的发光以太晶球。殖民者（包括附近病床上的伤员）即使在太阳耀斑期间也能通过凝视晶球获得高额娱乐满足。</TM_AA_PonderingOrb.description>
+  <TM_AA_GroundPenetratingScanner.label>以太地质扫描仪</TM_AA_GroundPenetratingScanner.label>
+  <TM_AA_GroundPenetratingScanner.description>由加压以太管道供能的声呐增强奥术阵列。无需电力即可探测深层地下矿脉，并无视太阳耀斑。</TM_AA_GroundPenetratingScanner.description>
+  <TM_AA_LongRangeMineralScanner.label>以太远距离矿物扫描仪</TM_AA_LongRangeMineralScanner.label>
+  <TM_AA_LongRangeMineralScanner.description>由加压以太管道供能的倾斜水晶碟形阵列。无需电力即可探测世界地图上的远方矿脉，并无视太阳耀斑。</TM_AA_LongRangeMineralScanner.description>
+  <TM_AA_DeepDrill.label>以太深层钻井</TM_AA_DeepDrill.label>
+  <TM_AA_DeepDrill.description>配备双加压蓝宝石气缸的三脚采矿钻机。无需电力即可开采深层地下矿物，并无视太阳耀斑。</TM_AA_DeepDrill.description>
+</LanguageData>

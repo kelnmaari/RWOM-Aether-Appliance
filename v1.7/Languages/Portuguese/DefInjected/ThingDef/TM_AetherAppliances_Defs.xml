@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_AA_Smithy.label>forja de éter</TM_AA_Smithy.label>
+  <TM_AA_Smithy.description>Uma estação de forja arcana alimentada por condutas de Éter pressurizado em vez de eletricidade. Imune a erupções solares e impulsos PEM. Suporta todas as receitas de forja.</TM_AA_Smithy.description>
+
+  <TM_AA_Stove.label>fogão de éter</TM_AA_Stove.label>
+  <TM_AA_Stove.description>Um fogão arcano limpo com quatro discos térmicos de safira alimentados por condutas de Éter pressurizado. Imune a erupções solares e não produz fumo. Suporta todas as receitas do fogão elétrico.</TM_AA_Stove.description>
+
+  <TM_AA_Smelter.label>fundição de éter</TM_AA_Smelter.label>
+  <TM_AA_Smelter.description>Um cadinho de fundição arcano de alto rendimento movido a Éter pressurizado. Imune a erupções solares. Extrai metal de escória e funde armas ou vestuário.</TM_AA_Smelter.description>
+
+  <TM_AA_MachiningTable.label>bancada de maquinagem de éter</TM_AA_MachiningTable.label>
+  <TM_AA_MachiningTable.description>Uma fresadora de precisão e mesa de montagem movida por condutas de Éter pressurizado. Imune a erupções solares. Suporta todas as receitas da bancada de maquinagem.</TM_AA_MachiningTable.description>
+
+  <TM_AA_Crematorium.label>crematório de éter</TM_AA_Crematorium.label>
+  <TM_AA_Crematorium.description>Uma câmara de incineração arcana alimentada por Éter pressurizado. Imune a erupções solares. Funciona 40% mais depressa quando abastecida com Miasma Necrótico.</TM_AA_Crematorium.description>
+
+  <TM_AA_Refinery.label>refinaria de éter</TM_AA_Refinery.label>
+  <TM_AA_Refinery.description>Uma unidade de destilação arcana que refina combustível químico a partir de madeira ou matéria orgânica usando Éter pressurizado. Imune a erupções solares.</TM_AA_Refinery.description>
+
+  <TM_AA_StandingLamp.label>candeeiro de éter</TM_AA_StandingLamp.label>
+  <TM_AA_StandingLamp.description>Uma lanterna elegante em aço e ardósia que brilha com Éter pressurizado. Imune a erupções solares. A cor do brilho altera-se ao receber Éter rico em impurezas.</TM_AA_StandingLamp.description>
+
+  <TM_AA_WallLamp.label>candeeiro de parede de éter</TM_AA_WallLamp.label>
+  <TM_AA_WallLamp.description>Um aplique de parede em safira de Éter que ilumina corredores sem consumir eletricidade. Imune a erupções solares.</TM_AA_WallLamp.description>
+
+  <TM_AA_FloodLight.label>holofote de éter</TM_AA_FloodLight.label>
+  <TM_AA_FloodLight.description>Um projetor arcano de feixe largo em safira que ilumina grandes pátios e oficinas. Imune a erupções solares.</TM_AA_FloodLight.description>
+
+  <TM_AA_SunLamp.label>lâmpada solar de éter</TM_AA_SunLamp.label>
+  <TM_AA_SunLamp.description>Um emissor de safira de alta intensidade suficientemente luminoso para cultivar plantas no interior através de condutas de Éter pressurizado. Imune a erupções solares. Desliga-se automaticamente durante a noite.</TM_AA_SunLamp.description>
+
+  <TM_AA_Heater.label>aquecedor de éter</TM_AA_Heater.label>
+  <TM_AA_Heater.description>Converte Éter pressurizado em calor radiante limpo. Imune a erupções solares e impulsos PEM. A eficiência varia consoante as impurezas de Éter dissolvidas.</TM_AA_Heater.description>
+
+  <TM_AA_Cooler.label>arrefecedor de éter</TM_AA_Cooler.label>
+  <TM_AA_Cooler.description>Um permutador de calor arcano embutido na parede e alimentado por Éter pressurizado. Arrefece um lado enquanto expulsa calor residual pela retaguarda. Imune a erupções solares.</TM_AA_Cooler.description>
+
+  <TM_AA_Generator.label>gerador de éter</TM_AA_Generator.label>
+  <TM_AA_Generator.description>Converte Éter pressurizado das condutas ligadas diretamente em eletricidade estável para a colónia (1200 W em Mana Puro). O rendimento varia com as impurezas dissolvidas — Graça de Anima aumenta a potência e reduz o consumo; Surto Selvagem concede +35% de energia com risco de sobrecarga.</TM_AA_Generator.description>
+
+  <TM_AA_FabricationBench.label>bancada de fabrico de éter</TM_AA_FabricationBench.label>
+  <TM_AA_FabricationBench.description>Uma ampla bancada de montagem arcana de precisão equipada com dois manipuladores articulados em latão movidos por Éter pressurizado. Imune a erupções solares e impulsos PEM. Suporta todas as receitas da bancada de fabrico.</TM_AA_FabricationBench.description>
+
+  <TM_AA_HiTechResearchBench.label>bancada de investigação de alta tecnologia de éter</TM_AA_HiTechResearchBench.label>
+  <TM_AA_HiTechResearchBench.description>Uma mesa de laboratório arcana equipada com ecrã luminoso de Éter, ótica de latão e tubos de reagentes pressurizados. Imune a erupções solares. Liga-se tanto a multianalisadores comuns como aos de Éter.</TM_AA_HiTechResearchBench.description>
+
+  <TM_AA_MultiAnalyzer.label>multianalisador de éter</TM_AA_MultiAnalyzer.label>
+  <TM_AA_MultiAnalyzer.description>Um prisma de safira rodeado por anéis de astrolábio e alimentado por condutas de Éter pressurizado. Aumenta em +10% a velocidade de investigação de bancadas de alta tecnologia comuns e de Éter próximas, mesmo durante erupções solares.</TM_AA_MultiAnalyzer.description>
+
+  <TM_AA_ShipLandingBeacon.label>baliza de aterragem de nave de éter</TM_AA_ShipLandingBeacon.label>
+  <TM_AA_ShipLandingBeacon.description>Um marcador reforçado de plataforma de aterragem que projeta um farol de safira brilhante a partir de condutas de Éter pressurizado. Guia naves amigáveis mesmo durante erupções solares.</TM_AA_ShipLandingBeacon.description>
+
+  <TM_AA_PonderingOrb.label>orbe de contemplação</TM_AA_PonderingOrb.label>
+  <TM_AA_PonderingOrb.description>Um pedestal ornamentado em aço e ardósia em forma de garras que sustenta uma esfera cristalina de Éter onde rodopia luz estelar em miniatura. Os colonos (incluindo doentes em camas próximas) podem contemplar o orbe para lazer intenso mesmo durante erupções solares.</TM_AA_PonderingOrb.description>
+
+  <TM_AA_GroundPenetratingScanner.label>scanner subterrâneo de éter</TM_AA_GroundPenetratingScanner.label>
+  <TM_AA_GroundPenetratingScanner.description>Um conjunto arcano melhorado por sonar alimentado por condutas de Éter pressurizado. Localiza jazigos minerais profundos sem eletricidade e permanece imune a erupções solares.</TM_AA_GroundPenetratingScanner.description>
+
+  <TM_AA_LongRangeMineralScanner.label>scanner mineral de longo alcance de éter</TM_AA_LongRangeMineralScanner.label>
+  <TM_AA_LongRangeMineralScanner.description>Uma antena parabólica cristalina inclinada alimentada por condutas de Éter pressurizado. Deteta filões minerais distantes no mapa-mundo sem eletricidade e permanece imune a erupções solares.</TM_AA_LongRangeMineralScanner.description>
+
+  <TM_AA_DeepDrill.label>perfuradora profunda de éter</TM_AA_DeepDrill.label>
+  <TM_AA_DeepDrill.description>Uma perfuradora mineira em tripé com cilindros gémeos de safira pressurizada. Extrai minerais subterrâneos profundos sem eletricidade e mantém-se imune a erupções solares.</TM_AA_DeepDrill.description>
+</LanguageData>

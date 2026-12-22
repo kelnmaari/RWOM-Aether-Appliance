@@ -5,6 +5,13 @@ using Verse;
 
 namespace TorannMagic.AetherAppliances
 {
+    public sealed class AetherAppliancesMod : Mod
+    {
+        public AetherAppliancesMod(ModContentPack content) : base(content)
+        {
+        }
+    }
+
     [StaticConstructorOnStartup]
     public static class AetherAppliancesStartup
     {

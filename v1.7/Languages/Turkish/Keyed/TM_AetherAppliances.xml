@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_AA_Inspect>Eter: {0} | {1} ({2}/{3})&#10;{4}</TM_AA_Inspect>
+  <TM_AA_Status_Active>Basınçlı (Güneş patlamasına dayanıklı)</TM_AA_Status_Active>
+  <TM_AA_Status_Unpressurized>Eter basıncı yok</TM_AA_Status_Unpressurized>
+  <TM_AA_Status_Off>Kapalı</TM_AA_Status_Off>
+  <TM_AA_Status_Disabled>Eter Akışı devre dışı</TM_AA_Status_Disabled>
+  <TM_AA_Imp_Pure>Saf Mana: %100 verimlilik, normal tüketim.</TM_AA_Imp_Pure>
+  <TM_AA_Imp_Anima>Anima Lütfu: %110 verimlilik, -%15 tüketim, yatıştırıcı aura.</TM_AA_Imp_Anima>
+  <TM_AA_Imp_Wild>Vahşi Eter: %135 verimlilik, +%25 tüketim, aşırı yük/kıvılcım riski.</TM_AA_Imp_Wild>
+  <TM_AA_Imp_Necrotic>Nekrotik Miazma: %85 verimlilik, +%10 tüketim, miazma sızdırır.</TM_AA_Imp_Necrotic>
+  <TM_AA_Imp_NecroticCrem>Nekrotik Miazma: %140 yakma hızı, +%10 tüketim, miazma sızdırır.</TM_AA_Imp_NecroticCrem>
+  <TM_AA_Imp_Void>Hiçlik Sisi: %115 verimlilik, +%20 tüketim, hiçlik sisi sızdırır.</TM_AA_Imp_Void>
+</LanguageData>

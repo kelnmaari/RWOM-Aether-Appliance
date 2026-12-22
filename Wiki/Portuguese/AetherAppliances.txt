@@ -1,0 +1,34 @@
+ID: rwom_aa_overview
+Title: RWoM: Aparelhos de Éter
+Description: Bancadas de trabalho, iluminação, climatização, scanners, perfuradora profunda, orbe de contemplação e gerador movidos a Éter e imunes a erupções solares e PEM.
+
+ENDTAGS
+
+#RWoM: Aparelhos de Éter adiciona 21 equivalentes imunes a erupções solares e PEM dos aparelhos elétricos base, alimentados diretamente por condutas de Éter pressurizado de RWoM (ou por uma absorção ambiental suave quando sem ligação a tubos).#
+
+#As bancadas espelham as listas completas de receitas base, incluindo receitas de outros mods destinadas a bancadas elétricas comuns. Respeita a definição enableAetherFlow de RWoM.#
+
+#O Gerador de Éter (2x2) converte Éter canalizado diretamente em 1200 W de eletricidade para a colónia em Mana Puro. Com o DLC Royalty ativo, a Baliza de Aterragem de Nave de Éter guia naves amigáveis durante erupções solares.#
+
+@TM_AA_Generator@
+@TM_AA_Smithy@
+@TM_AA_Stove@
+@TM_AA_Smelter@
+@TM_AA_MachiningTable@
+@TM_AA_Crematorium@
+@TM_AA_Refinery@
+@TM_AA_FabricationBench@
+@TM_AA_HiTechResearchBench@
+@TM_AA_MultiAnalyzer@
+@TM_AA_StandingLamp@
+@TM_AA_WallLamp@
+@TM_AA_FloodLight@
+@TM_AA_SunLamp@
+@TM_AA_Heater@
+@TM_AA_Cooler@
+@TM_AA_PonderingOrb@
+@TM_AA_GroundPenetratingScanner@
+@TM_AA_LongRangeMineralScanner@
+@TM_AA_DeepDrill@
+
+~rwom_aa_impurities~

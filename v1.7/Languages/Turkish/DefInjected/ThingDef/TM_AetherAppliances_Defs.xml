@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_AA_Smithy.label>eter demirci ocağı</TM_AA_Smithy.label>
+  <TM_AA_Smithy.description>Elektrik yerine basınçlı Eter borularıyla çalışan arkana demirci tezgâhı. Güneş patlamalarına ve EMP darbelerine karşı bağışıklıdır. Tüm demircilik tariflerini destekler.</TM_AA_Smithy.description>
+  <TM_AA_Stove.label>eter ocağı</TM_AA_Stove.label>
+  <TM_AA_Stove.description>Basınçlı Eter borularından beslenen dört safir ısıtma halkasına sahip temiz arkana ocağı. Güneş patlamalarına dayanıklıdır ve hiç duman çıkarmaz. Tüm elektrikli ocak tariflerini destekler.</TM_AA_Stove.description>
+  <TM_AA_Smelter.label>eter ergitme ocağı</TM_AA_Smelter.label>
+  <TM_AA_Smelter.description>Basınçlı Eter ile çalışan yüksek verimli arkana pota ergiticisi. Güneş patlamalarına dayanıklıdır. Cüruftan metal çıkarır ve silah veya giysileri ergitir.</TM_AA_Smelter.description>
+  <TM_AA_MachiningTable.label>eter torna tezgâhı</TM_AA_MachiningTable.label>
+  <TM_AA_MachiningTable.description>Basınçlı Eter kanallarıyla çalışan hassas bir freze ve montaj masası. Güneş patlamalarına dayanıklıdır. Tüm torna tezgâhı tariflerini destekler.</TM_AA_MachiningTable.description>
+  <TM_AA_Crematorium.label>eter krematoryumu</TM_AA_Crematorium.label>
+  <TM_AA_Crematorium.description>Basınçlı Eter ile çalışan arkana yakma odası. Güneş patlamalarına dayanıklıdır. Nekrotik Miazma ile beslendiğinde %40 daha hızlı çalışır.</TM_AA_Crematorium.description>
+  <TM_AA_Refinery.label>eter rafinerisi</TM_AA_Refinery.label>
+  <TM_AA_Refinery.description>Basınçlı Eter kullanarak odundan veya organik maddelerden kimyakıt damıtan arkana arıtma düzeneği. Güneş patlamalarına dayanıklıdır.</TM_AA_Refinery.description>
+  <TM_AA_StandingLamp.label>eter lambası</TM_AA_StandingLamp.label>
+  <TM_AA_StandingLamp.description>Basınçlı Eter ile parlayan şık arduvaz-çelik fener. Güneş patlamalarına dayanıklıdır. Safsızlık açısından zengin Eterle beslendiğinde ışık rengi değişir.</TM_AA_StandingLamp.description>
+  <TM_AA_WallLamp.label>eter duvar lambası</TM_AA_WallLamp.label>
+  <TM_AA_WallLamp.description>Elektrik tüketmeden koridorları aydınlatan duvara monte safir Eter apliği. Güneş patlamalarına dayanıklıdır.</TM_AA_WallLamp.description>
+  <TM_AA_FloodLight.label>eter projektörü</TM_AA_FloodLight.label>
+  <TM_AA_FloodLight.description>Geniş avluları ve atölyeleri aydınlatan geniş açılı safir arkana projektörü. Güneş patlamalarına dayanıklıdır.</TM_AA_FloodLight.description>
+  <TM_AA_SunLamp.label>eter güneş lambası</TM_AA_SunLamp.label>
+  <TM_AA_SunLamp.description>Basınçlı Eter borularını kullanarak iç mekânda bitki yetiştirecek kadar parlak yüksek yoğunluklu safir yayıcı. Güneş patlamalarına dayanıklıdır. Gece otomatik olarak dinlenir.</TM_AA_SunLamp.description>
+  <TM_AA_Heater.label>eter ısıtıcısı</TM_AA_Heater.label>
+  <TM_AA_Heater.description>Basınçlı Eteri temiz ışınımlı ısıya dönüştürür. Güneş patlamalarına ve EMP darbelerine karşı bağışıklıdır. Verimlilik, çözünmüş Eter safsızlıklarıyla ölçeklenir.</TM_AA_Heater.description>
+  <TM_AA_Cooler.label>eter soğutucusu</TM_AA_Cooler.label>
+  <TM_AA_Cooler.description>Basınçlı Eterle çalışan duvara gömme arkana ısı eşanjörü. Bir tarafı soğuturken atık ısıyı arkadan dışarı atar. Güneş patlamalarına dayanıklıdır.</TM_AA_Cooler.description>
+  <TM_AA_Generator.label>eter jeneratörü</TM_AA_Generator.label>
+  <TM_AA_Generator.description>Bağlı borulardan gelen basınçlı Eteri doğrudan kararlı koloni elektriğine dönüştürür (Saf Manada 1200 W). Çıkış, çözünmüş safsızlıklarla ölçeklenir — Anima Lütfu tüketimi azaltırken çıkışı artırır, Vahşi Eter aşırı yük riskiyle +%35 güç sağlar.</TM_AA_Generator.description>
+  <TM_AA_FabricationBench.label>eter imalat tezgâhı</TM_AA_FabricationBench.label>
+  <TM_AA_FabricationBench.description>Basınçlı Eterle hareket eden çift eklemli pirinç manipülatörlerle donatılmış geniş, hassas arkana montaj tezgâhı. Güneş patlamalarına ve EMP darbelerine dayanıklıdır. Tüm imalat tezgâhı tariflerini destekler.</TM_AA_FabricationBench.description>
+  <TM_AA_HiTechResearchBench.label>eter yüksek teknoloji araştırma masası</TM_AA_HiTechResearchBench.label>
+  <TM_AA_HiTechResearchBench.description>Işıltılı bir Eter ekranı, pirinç optikler ve basınçlı reaktif tüpleriyle donatılmış arkana laboratuvar masası. Güneş patlamalarına dayanıklıdır. Hem vanilla hem de Eter Çoklu Analizörlerine bağlanır.</TM_AA_HiTechResearchBench.description>
+  <TM_AA_MultiAnalyzer.label>eter çoklu analizörü</TM_AA_MultiAnalyzer.label>
+  <TM_AA_MultiAnalyzer.description>Basınçlı Eter borularıyla beslenen usturlap halkalı safir prizma. Güneş patlamaları sırasında bile yakındaki vanilla ve Eter yüksek teknoloji araştırma masalarının araştırma hızını +%10 artırır.</TM_AA_MultiAnalyzer.description>
+  <TM_AA_ShipLandingBeacon.label>eter gemi iniş feneri</TM_AA_ShipLandingBeacon.label>
+  <TM_AA_ShipLandingBeacon.description>Basınçlı Eter borularından parlak safir bir işaret ışığı yayan güçlendirilmiş iniş pisti işaretçisi. Güneş patlamaları sırasında bile dost uzay gemilerine rehberlik eder.</TM_AA_ShipLandingBeacon.description>
+  <TM_AA_PonderingOrb.label>tefekkür küresi</TM_AA_PonderingOrb.label>
+  <TM_AA_PonderingOrb.description>İçinde minyatür yıldız ışıkları dönen parlak bir Eter kristal küresini tutan süslü arduvaz-çelik pençe kaidesi. Kolonistler (yakındaki yataklardaki hastalar dâhil) güneş patlamaları sırasında bile zengin eğlence için küreyi seyredebilir.</TM_AA_PonderingOrb.description>
+  <TM_AA_GroundPenetratingScanner.label>eter yeraltı tarayıcısı</TM_AA_GroundPenetratingScanner.label>
+  <TM_AA_GroundPenetratingScanner.description>Basınçlı Eter borularıyla çalışan sonar destekli arkana dizisi. Elektrik olmadan derin yeraltı maden yataklarını tespit eder ve güneş patlamalarına dayanıklıdır.</TM_AA_GroundPenetratingScanner.description>
+  <TM_AA_LongRangeMineralScanner.label>eter uzun menzilli maden tarayıcısı</TM_AA_LongRangeMineralScanner.label>
+  <TM_AA_LongRangeMineralScanner.description>Basınçlı Eter borularıyla beslenen eğimli kristal çanak dizisi. Elektrik olmadan dünya haritasındaki uzak maden kütlelerini tespit eder ve güneş patlamalarına dayanıklıdır.</TM_AA_LongRangeMineralScanner.description>
+  <TM_AA_DeepDrill.label>eter derin matkabı</TM_AA_DeepDrill.label>
+  <TM_AA_DeepDrill.description>İki basınçlı safir silindirli üç ayaklı maden matkabı. Elektrik olmadan derin yeraltı minerallerini çıkarır ve güneş patlamalarına dayanıklıdır.</TM_AA_DeepDrill.description>
+</LanguageData>

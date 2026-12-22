@@ -1,0 +1,25 @@
+ID: rwom_aa_impurities
+Title: Reacciones a impurezas de aspectos
+Description: Cómo modifican los aparatos de éter el Maná puro, Gracia de Ánima, Éter salvaje, Miasma necrótico y Bruma del vacío.
+
+ENDTAGS
+
+#Las impurezas de aspectos disueltas en el éter alteran la eficiencia, el consumo, el tono del brillo y los efectos secundarios ambientales:#
+
+#Maná puro: Eficiencia 100%, Crematorio 100%, Consumo 100%. Base (generador 1200 W), sin emisiones ni riesgo de sobrecarga.#
+
+#Gracia de Ánima: Eficiencia 110%, Crematorio 105%, Consumo 85%. Mayor eficiencia con menor consumo y suave emisión de Ánima (0.02/pulso).#
+
+#Éter salvaje: Eficiencia 135%, Crematorio 135%, Consumo 125%. Máximo impulso, 8% de probabilidad de sobrecarga por pulso, emisión Salvaje (0.025/pulso).#
+
+#Miasma necrótico: Eficiencia 85%, Crematorio 140%, Consumo 110%. Bancos estándar más lentos pero cremación más rápida (+40%), fuga de miasma (0.035/pulso).#
+
+#Bruma del vacío: Eficiencia 115%, Crematorio 120%, Consumo 120%. Alta salida y consumo, fuga de Bruma del vacío (0.035/pulso).#
+
+@TM_ManaCrystal_Pure@
+@TM_ManaCrystal_Anima@
+@TM_ManaCrystal_Wild@
+@TM_ManaCrystal_Necrotic@
+@TM_ManaCrystal_Void@
+
+~rwom_aa_overview~

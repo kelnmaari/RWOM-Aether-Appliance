@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AA_Codex_Overview.label>Eterle Çalışan Cihazlar</TM_AA_Codex_Overview.label>
+  <TM_AA_Codex_Overview.text>Doğrudan RWoM basınçlı Eter borularıyla çalışan, güneş patlamasına ve EMP'ye bağışıklı 21 vanilla elektrikli cihaz muadili.</TM_AA_Codex_Overview.text>
+  <TM_AA_Codex_Overview.points.0.text>Doğrudan RWoM Eter borularına bağlanır (veya borusuzken ortamdan hafifçe sızan Eteri çeker). enableAetherFlow ayarını dikkate alır.</TM_AA_Codex_Overview.points.0.text>
+  <TM_AA_Codex_Overview.points.1.text>Tezgâhlar, vanilla elektrikli istasyonları hedefleyen modlu tarifler dâhil tüm vanilla tarif listelerini birebir yansıtır.</TM_AA_Codex_Overview.points.1.text>
+  <TM_AA_Codex_Overview.points.2.text>Eter Jeneratörü (2×2): borudan gelen Eteri Saf Manada doğrudan 1200 W elektriğe dönüştürür.</TM_AA_Codex_Overview.points.2.text>
+  <TM_AA_Codex_Overview.table.caption>Cihaz Başvuru Tablosu</TM_AA_Codex_Overview.table.caption>
+  <TM_AA_Codex_Overview.table.header.0>Yapı</TM_AA_Codex_Overview.table.header.0>
+  <TM_AA_Codex_Overview.table.header.1>Kategori</TM_AA_Codex_Overview.table.header.1>
+  <TM_AA_Codex_Overview.table.header.2>Tampon</TM_AA_Codex_Overview.table.header.2>
+  <TM_AA_Codex_Overview.table.header.3>Tüketim/sn</TM_AA_Codex_Overview.table.header.3>
+  <TM_AA_Codex_Overview.table.rows.0.cells.0.text>Eter Demirci Ocağı</TM_AA_Codex_Overview.table.rows.0.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.0.cells.1.text>Tezgâh</TM_AA_Codex_Overview.table.rows.0.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.1.cells.0.text>Eter Ocağı</TM_AA_Codex_Overview.table.rows.1.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.1.cells.1.text>Tezgâh</TM_AA_Codex_Overview.table.rows.1.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.2.cells.0.text>Eter Ergitme Ocağı</TM_AA_Codex_Overview.table.rows.2.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.2.cells.1.text>Tezgâh</TM_AA_Codex_Overview.table.rows.2.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.3.cells.0.text>Eter Torna Tezgâhı</TM_AA_Codex_Overview.table.rows.3.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.3.cells.1.text>Tezgâh</TM_AA_Codex_Overview.table.rows.3.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.4.cells.0.text>Eter Krematoryumu</TM_AA_Codex_Overview.table.rows.4.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.4.cells.1.text>Tezgâh</TM_AA_Codex_Overview.table.rows.4.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.5.cells.0.text>Eter Rafinerisi</TM_AA_Codex_Overview.table.rows.5.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.5.cells.1.text>Tezgâh</TM_AA_Codex_Overview.table.rows.5.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.6.cells.0.text>Eter İmalat Tezgâhı</TM_AA_Codex_Overview.table.rows.6.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.6.cells.1.text>Gelişmiş</TM_AA_Codex_Overview.table.rows.6.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.7.cells.0.text>Eter Yüksek Tek. Araştırma</TM_AA_Codex_Overview.table.rows.7.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.7.cells.1.text>Araştırma</TM_AA_Codex_Overview.table.rows.7.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.8.cells.0.text>Eter Çoklu Analizörü (+%10)</TM_AA_Codex_Overview.table.rows.8.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.8.cells.1.text>Araştırma</TM_AA_Codex_Overview.table.rows.8.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.9.cells.0.text>Eter Lambası</TM_AA_Codex_Overview.table.rows.9.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.9.cells.1.text>Aydınlatma</TM_AA_Codex_Overview.table.rows.9.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.10.cells.0.text>Eter Duvar Lambası</TM_AA_Codex_Overview.table.rows.10.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.10.cells.1.text>Aydınlatma</TM_AA_Codex_Overview.table.rows.10.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.11.cells.0.text>Eter Projektörü</TM_AA_Codex_Overview.table.rows.11.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.11.cells.1.text>Aydınlatma</TM_AA_Codex_Overview.table.rows.11.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.12.cells.0.text>Eter Güneş Lambası</TM_AA_Codex_Overview.table.rows.12.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.12.cells.1.text>Aydınlatma</TM_AA_Codex_Overview.table.rows.12.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.13.cells.0.text>Eter Isıtıcısı</TM_AA_Codex_Overview.table.rows.13.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.13.cells.1.text>İklim</TM_AA_Codex_Overview.table.rows.13.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.14.cells.0.text>Eter Soğutucusu</TM_AA_Codex_Overview.table.rows.14.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.14.cells.1.text>İklim</TM_AA_Codex_Overview.table.rows.14.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.15.cells.0.text>Eter Jeneratörü (1200 W)</TM_AA_Codex_Overview.table.rows.15.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.15.cells.1.text>Güç</TM_AA_Codex_Overview.table.rows.15.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.16.cells.0.text>Tefekkür Küresi</TM_AA_Codex_Overview.table.rows.16.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.16.cells.1.text>Eğlence</TM_AA_Codex_Overview.table.rows.16.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.17.cells.0.text>Eter Yeraltı Tarayıcısı</TM_AA_Codex_Overview.table.rows.17.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.17.cells.1.text>Tarayıcı</TM_AA_Codex_Overview.table.rows.17.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.18.cells.0.text>Eter Uzun Menzilli Tarayıcı</TM_AA_Codex_Overview.table.rows.18.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.18.cells.1.text>Tarayıcı</TM_AA_Codex_Overview.table.rows.18.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.19.cells.0.text>Eter Derin Matkabı</TM_AA_Codex_Overview.table.rows.19.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.19.cells.1.text>Madencilik</TM_AA_Codex_Overview.table.rows.19.cells.1.text>
+  <TM_AA_Codex_Overview.tip>Royalty etkinken Eter Gemi İniş Feneri güneş patlamaları sırasında bile dost gemilere rehberlik eder (tampon 20, tüketim 0.03/sn).</TM_AA_Codex_Overview.tip>
+
+  <TM_AA_Codex_Impurities.label>Öz Safsızlık Tepkimeleri</TM_AA_Codex_Impurities.label>
+  <TM_AA_Codex_Impurities.text>Bağlı borulardan akan Eter özü; cihaz verimliliğini, tüketimi, parıltı rengini ve ortam salınımlarını değiştirir.</TM_AA_Codex_Impurities.text>
+  <TM_AA_Codex_Impurities.table.caption>Safsızlık Değiştiricileri</TM_AA_Codex_Impurities.table.caption>
+  <TM_AA_Codex_Impurities.table.header.0>Öz</TM_AA_Codex_Impurities.table.header.0>
+  <TM_AA_Codex_Impurities.table.header.1>Verimlilik</TM_AA_Codex_Impurities.table.header.1>
+  <TM_AA_Codex_Impurities.table.header.2>Krematoryum</TM_AA_Codex_Impurities.table.header.2>
+  <TM_AA_Codex_Impurities.table.header.3>Tüketim</TM_AA_Codex_Impurities.table.header.3>
+  <TM_AA_Codex_Impurities.table.header.4>Yan Etkiler</TM_AA_Codex_Impurities.table.header.4>
+  <TM_AA_Codex_Impurities.table.rows.0.cells.0.text>Saf Mana</TM_AA_Codex_Impurities.table.rows.0.cells.0.text>
+  <TM_AA_Codex_Impurities.table.rows.0.cells.4.text>Temel (1200 W), salınım veya aşırı yük riski yok</TM_AA_Codex_Impurities.table.rows.0.cells.4.text>
+  <TM_AA_Codex_Impurities.table.rows.1.cells.0.text>Anima Lütfu</TM_AA_Codex_Impurities.table.rows.1.cells.0.text>
+  <TM_AA_Codex_Impurities.table.rows.1.cells.4.text>Artırılmış verimlilik, düşük tüketim, 0.02/nabız Anima salınımı</TM_AA_Codex_Impurities.table.rows.1.cells.4.text>
+  <TM_AA_Codex_Impurities.table.rows.2.cells.0.text>Vahşi Eter</TM_AA_Codex_Impurities.table.rows.2.cells.0.text>
+  <TM_AA_Codex_Impurities.table.rows.2.cells.4.text>Nabız başına %8 aşırı yük riski, 0.025/nabız Vahşi salınım</TM_AA_Codex_Impurities.table.rows.2.cells.4.text>
+  <TM_AA_Codex_Impurities.table.rows.3.cells.0.text>Nekrotik Miazma</TM_AA_Codex_Impurities.table.rows.3.cells.0.text>
+  <TM_AA_Codex_Impurities.table.rows.3.cells.4.text>En hızlı yakma (+%40), 0.035/nabız miazma sızıntısı</TM_AA_Codex_Impurities.table.rows.3.cells.4.text>
+  <TM_AA_Codex_Impurities.table.rows.4.cells.0.text>Hiçlik Sisi</TM_AA_Codex_Impurities.table.rows.4.cells.0.text>
+  <TM_AA_Codex_Impurities.table.rows.4.cells.4.text>Yüksek çıkış ve tüketim, 0.035/nabız Hiçlik sızıntısı</TM_AA_Codex_Impurities.table.rows.4.cells.4.text>
+  <TM_AA_Codex_Impurities.tip>Vahşi Etere yatkın jeneratörler için kararlı Saf Mana istiyorsan Filtreleme Duvarları akış yukarısındaki çözünmüş safsızlıkları temizler.</TM_AA_Codex_Impurities.tip>
+</LanguageData>

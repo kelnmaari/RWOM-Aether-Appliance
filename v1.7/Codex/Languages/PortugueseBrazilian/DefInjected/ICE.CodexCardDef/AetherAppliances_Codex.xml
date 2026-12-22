@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AA_Codex_Overview.label>Aparelhos movidos a Éter</TM_AA_Codex_Overview.label>
+  <TM_AA_Codex_Overview.text>21 equivalentes imunes a erupções solares e PEM dos aparelhos elétricos originais, alimentados diretamente por conduítes de Éter pressurizado do RWoM.</TM_AA_Codex_Overview.text>
+  <TM_AA_Codex_Overview.points.0.text>Conectam-se diretamente aos conduítes de Éter do RWoM (ou absorvem suavemente Éter ambiente quando sem tubos). Respeitam a configuração enableAetherFlow.</TM_AA_Codex_Overview.points.0.text>
+  <TM_AA_Codex_Overview.points.1.text>As bancadas espelham listas completas de receitas originais, incluindo receitas de outros mods voltadas a estações elétricas comuns.</TM_AA_Codex_Overview.points.1.text>
+  <TM_AA_Codex_Overview.points.2.text>Gerador de Éter (2×2): converte Éter encanado diretamente em 1200 W de eletricidade em Mana Puro.</TM_AA_Codex_Overview.points.2.text>
+  <TM_AA_Codex_Overview.table.caption>Referência de Aparelhos</TM_AA_Codex_Overview.table.caption>
+  <TM_AA_Codex_Overview.table.header.0>Construção</TM_AA_Codex_Overview.table.header.0>
+  <TM_AA_Codex_Overview.table.header.1>Categoria</TM_AA_Codex_Overview.table.header.1>
+  <TM_AA_Codex_Overview.table.header.2>Buffer</TM_AA_Codex_Overview.table.header.2>
+  <TM_AA_Codex_Overview.table.header.3>Consumo/s</TM_AA_Codex_Overview.table.header.3>
+  <TM_AA_Codex_Overview.table.rows.0.cells.0.text>Forja de Éter</TM_AA_Codex_Overview.table.rows.0.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.0.cells.1.text>Bancada</TM_AA_Codex_Overview.table.rows.0.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.1.cells.0.text>Fogão de Éter</TM_AA_Codex_Overview.table.rows.1.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.1.cells.1.text>Bancada</TM_AA_Codex_Overview.table.rows.1.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.2.cells.0.text>Fundição de Éter</TM_AA_Codex_Overview.table.rows.2.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.2.cells.1.text>Bancada</TM_AA_Codex_Overview.table.rows.2.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.3.cells.0.text>Bancada de Usinagem de Éter</TM_AA_Codex_Overview.table.rows.3.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.3.cells.1.text>Bancada</TM_AA_Codex_Overview.table.rows.3.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.4.cells.0.text>Crematório de Éter</TM_AA_Codex_Overview.table.rows.4.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.4.cells.1.text>Bancada</TM_AA_Codex_Overview.table.rows.4.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.5.cells.0.text>Refinaria de Éter</TM_AA_Codex_Overview.table.rows.5.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.5.cells.1.text>Bancada</TM_AA_Codex_Overview.table.rows.5.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.6.cells.0.text>Bancada de Fabricação de Éter</TM_AA_Codex_Overview.table.rows.6.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.6.cells.1.text>Avançada</TM_AA_Codex_Overview.table.rows.6.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.7.cells.0.text>Bancada de Alta Tecnologia de Éter</TM_AA_Codex_Overview.table.rows.7.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.7.cells.1.text>Pesquisa</TM_AA_Codex_Overview.table.rows.7.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.8.cells.0.text>Multianalisador de Éter (+10%)</TM_AA_Codex_Overview.table.rows.8.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.8.cells.1.text>Pesquisa</TM_AA_Codex_Overview.table.rows.8.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.9.cells.0.text>Luminária de Éter</TM_AA_Codex_Overview.table.rows.9.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.9.cells.1.text>Iluminação</TM_AA_Codex_Overview.table.rows.9.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.10.cells.0.text>Luminária de Parede de Éter</TM_AA_Codex_Overview.table.rows.10.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.10.cells.1.text>Iluminação</TM_AA_Codex_Overview.table.rows.10.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.11.cells.0.text>Refletor de Éter</TM_AA_Codex_Overview.table.rows.11.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.11.cells.1.text>Iluminação</TM_AA_Codex_Overview.table.rows.11.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.12.cells.0.text>Lâmpada Solar de Éter</TM_AA_Codex_Overview.table.rows.12.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.12.cells.1.text>Iluminação</TM_AA_Codex_Overview.table.rows.12.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.13.cells.0.text>Aquecedor de Éter</TM_AA_Codex_Overview.table.rows.13.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.13.cells.1.text>Climatização</TM_AA_Codex_Overview.table.rows.13.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.14.cells.0.text>Resfriador de Éter</TM_AA_Codex_Overview.table.rows.14.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.14.cells.1.text>Climatização</TM_AA_Codex_Overview.table.rows.14.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.15.cells.0.text>Gerador de Éter (1200 W)</TM_AA_Codex_Overview.table.rows.15.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.15.cells.1.text>Energia</TM_AA_Codex_Overview.table.rows.15.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.16.cells.0.text>Orbe de Contemplação</TM_AA_Codex_Overview.table.rows.16.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.16.cells.1.text>Lazer</TM_AA_Codex_Overview.table.rows.16.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.17.cells.0.text>Scanner Subterrâneo de Éter</TM_AA_Codex_Overview.table.rows.17.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.17.cells.1.text>Scanner</TM_AA_Codex_Overview.table.rows.17.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.18.cells.0.text>Scanner Mineral de Longo Alcance de Éter</TM_AA_Codex_Overview.table.rows.18.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.18.cells.1.text>Scanner</TM_AA_Codex_Overview.table.rows.18.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.19.cells.0.text>Broca Profunda de Éter</TM_AA_Codex_Overview.table.rows.19.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.19.cells.1.text>Mineração</TM_AA_Codex_Overview.table.rows.19.cells.1.text>
+  <TM_AA_Codex_Overview.tip>Com o DLC Royalty ativo, o Sinalizador de Pouso de Nave de Éter guia naves aliadas mesmo durante erupções solares (buffer 20, consumo 0.03/s).</TM_AA_Codex_Overview.tip>
+
+  <TM_AA_Codex_Impurities.label>Reações às Impurezas de Aspecto</TM_AA_Codex_Impurities.label>
+  <TM_AA_Codex_Impurities.text>O aspecto de Éter que flui pelos conduítes conectados altera a eficiência, o consumo, o tom do brilho e as emissões ambientais dos aparelhos.</TM_AA_Codex_Impurities.text>
+  <TM_AA_Codex_Impurities.table.caption>Modificadores de Impureza</TM_AA_Codex_Impurities.table.caption>
+  <TM_AA_Codex_Impurities.table.header.0>Aspecto</TM_AA_Codex_Impurities.table.header.0>
+  <TM_AA_Codex_Impurities.table.header.1>Eficiência</TM_AA_Codex_Impurities.table.header.1>
+  <TM_AA_Codex_Impurities.table.header.2>Crematório</TM_AA_Codex_Impurities.table.header.2>
+  <TM_AA_Codex_Impurities.table.header.3>Consumo</TM_AA_Codex_Impurities.table.header.3>
+  <TM_AA_Codex_Impurities.table.header.4>Efeitos Colaterais</TM_AA_Codex_Impurities.table.header.4>
+  <TM_AA_Codex_Impurities.table.rows.0.cells.0.text>Mana Puro</TM_AA_Codex_Impurities.table.rows.0.cells.0.text>
+  <TM_AA_Codex_Impurities.table.rows.0.cells.4.text>Base (1200 W), sem emissões ou risco de sobrecarga</TM_AA_Codex_Impurities.table.rows.0.cells.4.text>
+  <TM_AA_Codex_Impurities.table.rows.1.cells.0.text>Graça de Anima</TM_AA_Codex_Impurities.table.rows.1.cells.0.text>
+  <TM_AA_Codex_Impurities.table.rows.1.cells.4.text>Eficiência aumentada, menor consumo, emissão de Anima 0.02/pulso</TM_AA_Codex_Impurities.table.rows.1.cells.4.text>
+  <TM_AA_Codex_Impurities.table.rows.2.cells.0.text>Surto Selvagem</TM_AA_Codex_Impurities.table.rows.2.cells.0.text>
+  <TM_AA_Codex_Impurities.table.rows.2.cells.4.text>8% de chance de sobrecarga por pulso, emissão Selvagem 0.025/pulso</TM_AA_Codex_Impurities.table.rows.2.cells.4.text>
+  <TM_AA_Codex_Impurities.table.rows.3.cells.0.text>Miasma Necrótico</TM_AA_Codex_Impurities.table.rows.3.cells.0.text>
+  <TM_AA_Codex_Impurities.table.rows.3.cells.4.text>Cremação mais rápida (+40%), vazamento de miasma 0.035/pulso</TM_AA_Codex_Impurities.table.rows.3.cells.4.text>
+  <TM_AA_Codex_Impurities.table.rows.4.cells.0.text>Névoa do Vazio</TM_AA_Codex_Impurities.table.rows.4.cells.0.text>
+  <TM_AA_Codex_Impurities.table.rows.4.cells.4.text>Alta saída e consumo, vazamento de Névoa do Vazio 0.035/pulso</TM_AA_Codex_Impurities.table.rows.4.cells.4.text>
+  <TM_AA_Codex_Impurities.tip>Paredes Filtrantes removem impurezas dissolvidas rio acima se você quiser Mana Puro estável para geradores propensos a Surto Selvagem.</TM_AA_Codex_Impurities.tip>
+</LanguageData>

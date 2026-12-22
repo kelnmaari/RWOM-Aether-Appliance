@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_AA_Smithy.label>эфирная кузница</TM_AA_Smithy.label>
+  <TM_AA_Smithy.description>Арканная кузнечная станция, работающая от труб сжатого эфира вместо электричества. Неуязвима к солнечным вспышкам и ЭМИ. Поддерживает все рецепты кузницы.</TM_AA_Smithy.description>
+  <TM_AA_Stove.label>эфирная плита</TM_AA_Stove.label>
+  <TM_AA_Stove.description>Чистая арканная плита с четырьмя сапфировыми конфорками от труб сжатого эфира. Неуязвима к солнечным вспышкам и не даёт дыма. Поддерживает все рецепты электроплиты.</TM_AA_Stove.description>
+  <TM_AA_Smelter.label>эфирная плавильня</TM_AA_Smelter.label>
+  <TM_AA_Smelter.description>Мощная арканная тигельная плавильня на сжатом эфире. Неуязвима к солнечным вспышкам. Выплавляет металл из обломков и переплавляет оружие или одежду.</TM_AA_Smelter.description>
+  <TM_AA_MachiningTable.label>эфирный слесарный стол</TM_AA_MachiningTable.label>
+  <TM_AA_MachiningTable.description>Точный фрезерно-сборочный стол на каналах сжатого эфира. Неуязвим к солнечным вспышкам. Поддерживает все рецепты слесарного стола.</TM_AA_MachiningTable.description>
+  <TM_AA_Crematorium.label>эфирный крематорий</TM_AA_Crematorium.label>
+  <TM_AA_Crematorium.description>Арканная камера сжигания на сжатом эфире. Неуязвима к солнечным вспышкам. Работает на 40% быстрее при подаче Некротических миазм.</TM_AA_Crematorium.description>
+  <TM_AA_Refinery.label>эфирный завод химтоплива</TM_AA_Refinery.label>
+  <TM_AA_Refinery.description>Арканная перегонная установка, получающая химтопливо из древесины или органики на сжатом эфире. Неуязвима к солнечным вспышкам.</TM_AA_Refinery.description>
+  <TM_AA_StandingLamp.label>эфирная лампа</TM_AA_StandingLamp.label>
+  <TM_AA_StandingLamp.description>Изящный фонарь из сланцевой стали, светящийся от сжатого эфира. Неуязвим к солнечным вспышкам. Цвет свечения меняется при подаче эфира с примесями.</TM_AA_StandingLamp.description>
+  <TM_AA_WallLamp.label>настенная эфирная лампа</TM_AA_WallLamp.label>
+  <TM_AA_WallLamp.description>Настенный сапфировый эфирный светильник, освещающий коридоры без расхода электричества. Неуязвим к солнечным вспышкам.</TM_AA_WallLamp.description>
+  <TM_AA_FloodLight.label>эфирный прожектор</TM_AA_FloodLight.label>
+  <TM_AA_FloodLight.description>Широкоугольный сапфировый арканный прожектор, освещающий просторные дворы и мастерские. Неуязвим к солнечным вспышкам.</TM_AA_FloodLight.description>
+  <TM_AA_SunLamp.label>эфирная лампа роста</TM_AA_SunLamp.label>
+  <TM_AA_SunLamp.description>Мощный сапфировый излучатель на трубах сжатого эфира, позволяющий выращивать растения в помещении. Неуязвим к солнечным вспышкам. Автоматически отключается на ночь.</TM_AA_SunLamp.description>
+  <TM_AA_Heater.label>эфирный обогреватель</TM_AA_Heater.label>
+  <TM_AA_Heater.description>Преобразует сжатый эфир в чистое лучистое тепло. Неуязвим к солнечным вспышкам и ЭМИ. Эффективность зависит от растворённых в эфире примесей.</TM_AA_Heater.description>
+  <TM_AA_Cooler.label>эфирный кондиционер</TM_AA_Cooler.label>
+  <TM_AA_Cooler.description>Встроенный в стену арканный теплообменник на сжатом эфире. Охлаждает одну сторону и отводит тепло сзади. Неуязвим к солнечным вспышкам.</TM_AA_Cooler.description>
+  <TM_AA_Generator.label>эфирный генератор</TM_AA_Generator.label>
+  <TM_AA_Generator.description>Преобразует сжатый эфир из подключённых труб напрямую в стабильное электричество колонии (1200 Вт на Чистой мане). Выход зависит от растворённых примесей: Благодать Анимы повышает отдачу и снижает расход, а Дикий всплеск даёт +35% мощности с риском перегрузки.</TM_AA_Generator.description>
+</LanguageData>

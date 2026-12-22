@@ -1,0 +1,25 @@
+ID: rwom_aa_impurities
+Title: Reações às Impurezas de Aspeto
+Description: Como Mana Puro, Graça de Anima, Surto Selvagem, Miasma Necrótico e Névoa do Vazio modificam os Aparelhos de Éter.
+
+ENDTAGS
+
+#As impurezas de aspeto dissolvidas no Éter alteram a eficiência, o consumo, a tonalidade do brilho e os efeitos secundários ambientais dos aparelhos:#
+
+#Mana Puro: Eficiência 100%, Crematório 100%, Consumo 100%. Referência (gerador de 1200 W), sem emissões nem risco de sobrecarga.#
+
+#Graça de Anima: Eficiência 110%, Crematório 105%, Consumo 85%. Eficiência aumentada com menor consumo e emissão suave de Anima (0.02/pulso).#
+
+#Surto Selvagem: Eficiência 135%, Crematório 135%, Consumo 125%. Impulso máximo, 8% de probabilidade de sobrecarga por pulso e emissão Selvagem (0.025/pulso).#
+
+#Miasma Necrótico: Eficiência 85%, Crematório 140%, Consumo 110%. Bancadas padrão mais lentas, mas cremação mais rápida (+40%); liberta miasma (0.035/pulso).#
+
+#Névoa do Vazio: Eficiência 115%, Crematório 120%, Consumo 120%. Alto rendimento e consumo; liberta Névoa do Vazio (0.035/pulso).#
+
+@TM_ManaCrystal_Pure@
+@TM_ManaCrystal_Anima@
+@TM_ManaCrystal_Wild@
+@TM_ManaCrystal_Necrotic@
+@TM_ManaCrystal_Void@
+
+~rwom_aa_overview~

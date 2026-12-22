@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AA_Codex_Overview.label>以太驱动设备</TM_AA_Codex_Overview.label>
+  <TM_AA_Codex_Overview.text>21 种无视太阳耀斑与电磁脉冲的原版电器替代设备，由 RWoM 加压以太管道直接供能。</TM_AA_Codex_Overview.text>
+  <TM_AA_Codex_Overview.points.0.text>直接连接 RWoM 以太管道（未接管时微弱汲取环境以太）。遵循 enableAetherFlow 设置。</TM_AA_Codex_Overview.points.0.text>
+  <TM_AA_Codex_Overview.points.1.text>工作台完整镜像原版全部配方列表，包括针对原版电力工作台的模组配方。</TM_AA_Codex_Overview.points.1.text>
+  <TM_AA_Codex_Overview.points.2.text>以太发电机（2×2）：在纯净魔力下可将管道以太直接转化为 1200 W 电力。</TM_AA_Codex_Overview.points.2.text>
+  <TM_AA_Codex_Overview.table.caption>设备参考表</TM_AA_Codex_Overview.table.caption>
+  <TM_AA_Codex_Overview.table.header.0>建筑</TM_AA_Codex_Overview.table.header.0>
+  <TM_AA_Codex_Overview.table.header.1>类别</TM_AA_Codex_Overview.table.header.1>
+  <TM_AA_Codex_Overview.table.header.2>缓冲容量</TM_AA_Codex_Overview.table.header.2>
+  <TM_AA_Codex_Overview.table.header.3>消耗/秒</TM_AA_Codex_Overview.table.header.3>
+  <TM_AA_Codex_Overview.table.rows.0.cells.0.text>以太锻造台</TM_AA_Codex_Overview.table.rows.0.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.0.cells.1.text>工作台</TM_AA_Codex_Overview.table.rows.0.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.1.cells.0.text>以太炉灶</TM_AA_Codex_Overview.table.rows.1.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.1.cells.1.text>工作台</TM_AA_Codex_Overview.table.rows.1.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.2.cells.0.text>以太熔炼炉</TM_AA_Codex_Overview.table.rows.2.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.2.cells.1.text>工作台</TM_AA_Codex_Overview.table.rows.2.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.3.cells.0.text>以太机械加工台</TM_AA_Codex_Overview.table.rows.3.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.3.cells.1.text>工作台</TM_AA_Codex_Overview.table.rows.3.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.4.cells.0.text>以太火化炉</TM_AA_Codex_Overview.table.rows.4.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.4.cells.1.text>工作台</TM_AA_Codex_Overview.table.rows.4.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.5.cells.0.text>以太精炼厂</TM_AA_Codex_Overview.table.rows.5.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.5.cells.1.text>工作台</TM_AA_Codex_Overview.table.rows.5.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.6.cells.0.text>以太精密装配台</TM_AA_Codex_Overview.table.rows.6.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.6.cells.1.text>高级</TM_AA_Codex_Overview.table.rows.6.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.7.cells.0.text>以太高科技研究台</TM_AA_Codex_Overview.table.rows.7.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.7.cells.1.text>研究</TM_AA_Codex_Overview.table.rows.7.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.8.cells.0.text>以太多元分析仪 (+10%)</TM_AA_Codex_Overview.table.rows.8.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.8.cells.1.text>研究</TM_AA_Codex_Overview.table.rows.8.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.9.cells.0.text>以太立灯</TM_AA_Codex_Overview.table.rows.9.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.9.cells.1.text>照明</TM_AA_Codex_Overview.table.rows.9.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.10.cells.0.text>以太壁灯</TM_AA_Codex_Overview.table.rows.10.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.10.cells.1.text>照明</TM_AA_Codex_Overview.table.rows.10.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.11.cells.0.text>以太探照灯</TM_AA_Codex_Overview.table.rows.11.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.11.cells.1.text>照明</TM_AA_Codex_Overview.table.rows.11.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.12.cells.0.text>以太太阳灯</TM_AA_Codex_Overview.table.rows.12.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.12.cells.1.text>照明</TM_AA_Codex_Overview.table.rows.12.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.13.cells.0.text>以太加热器</TM_AA_Codex_Overview.table.rows.13.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.13.cells.1.text>温控</TM_AA_Codex_Overview.table.rows.13.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.14.cells.0.text>以太制冷机</TM_AA_Codex_Overview.table.rows.14.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.14.cells.1.text>温控</TM_AA_Codex_Overview.table.rows.14.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.15.cells.0.text>以太发电机 (1200 W)</TM_AA_Codex_Overview.table.rows.15.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.15.cells.1.text>电力</TM_AA_Codex_Overview.table.rows.15.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.16.cells.0.text>冥思晶球</TM_AA_Codex_Overview.table.rows.16.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.16.cells.1.text>娱乐</TM_AA_Codex_Overview.table.rows.16.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.17.cells.0.text>以太地质扫描仪</TM_AA_Codex_Overview.table.rows.17.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.17.cells.1.text>扫描仪</TM_AA_Codex_Overview.table.rows.17.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.18.cells.0.text>以太远距离矿物扫描仪</TM_AA_Codex_Overview.table.rows.18.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.18.cells.1.text>扫描仪</TM_AA_Codex_Overview.table.rows.18.cells.1.text>
+  <TM_AA_Codex_Overview.table.rows.19.cells.0.text>以太深层钻井</TM_AA_Codex_Overview.table.rows.19.cells.0.text>
+  <TM_AA_Codex_Overview.table.rows.19.cells.1.text>采矿</TM_AA_Codex_Overview.table.rows.19.cells.1.text>
+  <TM_AA_Codex_Overview.tip>启用皇权（Royalty）DLC 后，以太飞船降落信标即使在太阳耀斑期间也能引导友方飞船（缓冲 20，消耗 0.03/秒）。</TM_AA_Codex_Overview.tip>
+
+  <TM_AA_Codex_Impurities.label>相性杂质反应</TM_AA_Codex_Impurities.label>
+  <TM_AA_Codex_Impurities.text>连接管道中流动的以太相性会改变设备的效率、消耗、发光色调与环境排放。</TM_AA_Codex_Impurities.text>
+  <TM_AA_Codex_Impurities.table.caption>杂质修正系数</TM_AA_Codex_Impurities.table.caption>
+  <TM_AA_Codex_Impurities.table.header.0>相性</TM_AA_Codex_Impurities.table.header.0>
+  <TM_AA_Codex_Impurities.table.header.1>效率</TM_AA_Codex_Impurities.table.header.1>
+  <TM_AA_Codex_Impurities.table.header.2>火化炉</TM_AA_Codex_Impurities.table.header.2>
+  <TM_AA_Codex_Impurities.table.header.3>消耗</TM_AA_Codex_Impurities.table.header.3>
+  <TM_AA_Codex_Impurities.table.header.4>副作用</TM_AA_Codex_Impurities.table.header.4>
+  <TM_AA_Codex_Impurities.table.rows.0.cells.0.text>纯净魔力</TM_AA_Codex_Impurities.table.rows.0.cells.0.text>
+  <TM_AA_Codex_Impurities.table.rows.0.cells.4.text>基准（1200 W），无排放与过载风险</TM_AA_Codex_Impurities.table.rows.0.cells.4.text>
+  <TM_AA_Codex_Impurities.table.rows.1.cells.0.text>仙灵恩泽</TM_AA_Codex_Impurities.table.rows.1.cells.0.text>
+  <TM_AA_Codex_Impurities.table.rows.1.cells.4.text>效率提升、消耗降低，0.02/脉冲仙灵释放</TM_AA_Codex_Impurities.table.rows.1.cells.4.text>
+  <TM_AA_Codex_Impurities.table.rows.2.cells.0.text>狂野以太</TM_AA_Codex_Impurities.table.rows.2.cells.0.text>
+  <TM_AA_Codex_Impurities.table.rows.2.cells.4.text>每次脉冲 8% 过载风险，0.025/脉冲狂野释放</TM_AA_Codex_Impurities.table.rows.2.cells.4.text>
+  <TM_AA_Codex_Impurities.table.rows.3.cells.0.text>死灵瘴气</TM_AA_Codex_Impurities.table.rows.3.cells.0.text>
+  <TM_AA_Codex_Impurities.table.rows.3.cells.4.text>最快火化（+40%），0.035/脉冲瘴气泄漏</TM_AA_Codex_Impurities.table.rows.3.cells.4.text>
+  <TM_AA_Codex_Impurities.table.rows.4.cells.0.text>虚空迷雾</TM_AA_Codex_Impurities.table.rows.4.cells.0.text>
+  <TM_AA_Codex_Impurities.table.rows.4.cells.4.text>高产出与高消耗，0.035/脉冲虚空泄漏</TM_AA_Codex_Impurities.table.rows.4.cells.4.text>
+  <TM_AA_Codex_Impurities.tip>如果你需要稳定的纯净魔力来供给易受狂野以太过载影响的发电机，可在上游使用滤魔墙剥离溶解杂质。</TM_AA_Codex_Impurities.tip>
+</LanguageData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_AA_Inspect>Ефір: {0} | {1} ({2}/{3})&#10;{4}</TM_AA_Inspect>
+  <TM_AA_Status_Active>Під тиском (імунітет до спалахів)</TM_AA_Status_Active>
+  <TM_AA_Status_Unpressurized>Немає тиску ефіру</TM_AA_Status_Unpressurized>
+  <TM_AA_Status_Off>Вимкнено</TM_AA_Status_Off>
+  <TM_AA_Status_Disabled>Систему Aether Flow вимкнено</TM_AA_Status_Disabled>
+  <TM_AA_Imp_Pure>Чиста мана: 100% ефективність, звичайна витрата.</TM_AA_Imp_Pure>
+  <TM_AA_Imp_Anima>Благодать Аніми: 110% ефективність, -15% витрати, заспокійлива аура.</TM_AA_Imp_Anima>
+  <TM_AA_Imp_Wild>Дикий ефір: 135% ефективність, +25% витрати, ризик перевантаження/іскор.</TM_AA_Imp_Wild>
+  <TM_AA_Imp_Necrotic>Некротичні міазми: 85% ефективність, +10% витрати, витік міазм.</TM_AA_Imp_Necrotic>
+  <TM_AA_Imp_NecroticCrem>Некротичні міазми: 140% швидкість кремації, +10% витрати, витік міазм.</TM_AA_Imp_NecroticCrem>
+  <TM_AA_Imp_Void>Серпанок Порожнечі: 115% ефективність, +20% витрати, витік серпанку.</TM_AA_Imp_Void>
+</LanguageData>

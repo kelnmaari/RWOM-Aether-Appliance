@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_AA_Inspect>Éter: {0} | {1} ({2}/{3})&#10;{4}</TM_AA_Inspect>
+  <TM_AA_Status_Active>Presurizado (inmune a erupciones solares)</TM_AA_Status_Active>
+  <TM_AA_Status_Unpressurized>Sin presión de éter</TM_AA_Status_Unpressurized>
+  <TM_AA_Status_Off>Apagado</TM_AA_Status_Off>
+  <TM_AA_Status_Disabled>Flujo de éter desactivado</TM_AA_Status_Disabled>
+  <TM_AA_Imp_Pure>Maná puro: 100% eficiencia, consumo normal.</TM_AA_Imp_Pure>
+  <TM_AA_Imp_Anima>Gracia de Ánima: 110% eficiencia, -15% consumo, aura relajante.</TM_AA_Imp_Anima>
+  <TM_AA_Imp_Wild>Éter salvaje: 135% eficiencia, +25% consumo, riesgo de sobrecarga/chispas.</TM_AA_Imp_Wild>
+  <TM_AA_Imp_Necrotic>Miasma necrótico: 85% eficiencia, +10% consumo, fuga de miasma.</TM_AA_Imp_Necrotic>
+  <TM_AA_Imp_NecroticCrem>Miasma necrótico: 140% velocidad de cremación, +10% consumo, fuga de miasma.</TM_AA_Imp_NecroticCrem>
+  <TM_AA_Imp_Void>Bruma del vacío: 115% eficiencia, +20% consumo, fuga de bruma del vacío.</TM_AA_Imp_Void>
+</LanguageData>

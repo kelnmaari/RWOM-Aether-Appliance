@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ICE.CodexFolderDef>
+    <defName>TM_AA_Codex_Folder</defName>
+    <label>Aether Appliances</label>
+    <glyph>Power</glyph>
+    <order>10</order>
+  </ICE.CodexFolderDef>
+
+  <ICE.CodexCardDef>
+    <defName>TM_AA_Codex_Overview</defName>
+    <label>Aether-Powered Appliances</label>
+    <folder>TM_AA_Codex_Folder</folder>
+    <order>10</order>
+    <icon>TM_AA_Generator</icon>
+    <about>
+      <li>TM_AA_Smithy</li>
+      <li>TM_AA_Stove</li>
+      <li>TM_AA_Smelter</li>
+      <li>TM_AA_MachiningTable</li>
+      <li>TM_AA_Crematorium</li>
+      <li>TM_AA_Refinery</li>
+      <li>TM_AA_StandingLamp</li>
+      <li>TM_AA_WallLamp</li>
+      <li>TM_AA_FloodLight</li>
+      <li>TM_AA_SunLamp</li>
+      <li>TM_AA_Heater</li>
+      <li>TM_AA_Cooler</li>
+      <li>TM_AA_FabricationBench</li>
+      <li>TM_AA_HiTechResearchBench</li>
+      <li>TM_AA_MultiAnalyzer</li>
+      <li>TM_AA_PonderingOrb</li>
+      <li>TM_AA_GroundPenetratingScanner</li>
+      <li>TM_AA_LongRangeMineralScanner</li>
+      <li>TM_AA_DeepDrill</li>
+    </about>
+    <text>21 solar-flare and EMP immune analogues of vanilla electrical appliances, powered directly by RWoM pressurized Aether conduits.</text>
+    <points>
+      <li><glyph>Check</glyph><text>Connects directly to RWoM Aether conduits (or gently trickles ambient Aether when unpiped). Respects enableAetherFlow.</text></li>
+      <li><glyph>Check</glyph><text>Workbenches mirror full vanilla recipe lists, including modded recipes targeting vanilla electric stations.</text></li>
+      <li><thing>TM_AA_Generator</thing><text>Aether Generator (2×2): converts piped Aether directly into 1200 W of electricity on Pure Mana.</text></li>
+    </points>
+    <table>
+      <caption>Appliance Reference</caption>
+      <sortable>true</sortable>
+      <header>
+        <li>Building</li>
+        <li>Category</li>
+        <li>Buffer</li>
+        <li>Drain/s</li>
+      </header>
+      <rows>
+        <li><li><thing>TM_AA_Smithy</thing><text>Aether Smithy</text></li><li>Workbench</li><li>40</li><li>0.09</li></li>
+        <li><li><thing>TM_AA_Stove</thing><text>Aether Stove</text></li><li>Workbench</li><li>35</li><li>0.08</li></li>
+        <li><li><thing>TM_AA_Smelter</thing><text>Aether Smelter</text></li><li>Workbench</li><li>60</li><li>0.18</li></li>
+        <li><li><thing>TM_AA_MachiningTable</thing><text>Aether Machining Table</text></li><li>Workbench</li><li>50</li><li>0.12</li></li>
+        <li><li><thing>TM_AA_Crematorium</thing><text>Aether Crematorium</text></li><li>Workbench</li><li>50</li><li>0.10</li></li>
+        <li><li><thing>TM_AA_Refinery</thing><text>Aether Refinery</text></li><li>Workbench</li><li>45</li><li>0.09</li></li>
+        <li><li><thing>TM_AA_FabricationBench</thing><text>Aether Fabrication Bench</text></li><li>Advanced</li><li>75</li><li>0.18</li></li>
+        <li><li><thing>TM_AA_HiTechResearchBench</thing><text>Aether Hi-Tech Research</text></li><li>Research</li><li>60</li><li>0.14</li></li>
+        <li><li><thing>TM_AA_MultiAnalyzer</thing><text>Aether Multi-Analyzer (+10%)</text></li><li>Research</li><li>55</li><li>0.10</li></li>
+        <li><li><thing>TM_AA_StandingLamp</thing><text>Aether Lamp</text></li><li>Lighting</li><li>10</li><li>0.012</li></li>
+        <li><li><thing>TM_AA_WallLamp</thing><text>Aether Wall Lamp</text></li><li>Lighting</li><li>8</li><li>0.010</li></li>
+        <li><li><thing>TM_AA_FloodLight</thing><text>Aether Floodlight</text></li><li>Lighting</li><li>20</li><li>0.030</li></li>
+        <li><li><thing>TM_AA_SunLamp</thing><text>Aether Sun Lamp</text></li><li>Lighting</li><li>80</li><li>0.42</li></li>
+        <li><li><thing>TM_AA_Heater</thing><text>Aether Heater</text></li><li>Climate</li><li>25</li><li>0.06</li></li>
+        <li><li><thing>TM_AA_Cooler</thing><text>Aether Cooler</text></li><li>Climate</li><li>30</li><li>0.075</li></li>
+        <li><li><thing>TM_AA_Generator</thing><text>Aether Generator (1200 W)</text></li><li>Power</li><li>80</li><li>0.22</li></li>
+        <li><li><thing>TM_AA_PonderingOrb</thing><text>Pondering Orb</text></li><li>Recreation</li><li>25</li><li>0.035</li></li>
+        <li><li><thing>TM_AA_GroundPenetratingScanner</thing><text>Aether Ground Scanner</text></li><li>Scanner</li><li>80</li><li>0.24</li></li>
+        <li><li><thing>TM_AA_LongRangeMineralScanner</thing><text>Aether Long-Range Scanner</text></li><li>Scanner</li><li>80</li><li>0.24</li></li>
+        <li><li><thing>TM_AA_DeepDrill</thing><text>Aether Deep Drill</text></li><li>Mining</li><li>45</li><li>0.12</li></li>
+      </rows>
+    </table>
+    <tip>With Royalty active, the Aether Ship Landing Beacon guides friendly craft even during solar flares (buffer 20, drain 0.03/s).</tip>
+    <research>
+      <li>TM_AetherEngineering</li>
+    </research>
+    <seeAlso>
+      <li>TM_AA_Codex_Impurities</li>
+    </seeAlso>
+  </ICE.CodexCardDef>
+
+  <ICE.CodexCardDef>
+    <defName>TM_AA_Codex_Impurities</defName>
+    <label>Aspect Impurity Reactions</label>
+    <folder>TM_AA_Codex_Folder</folder>
+    <order>20</order>
+    <glyph>Tune</glyph>
+    <text>The Aether aspect flowing through connected pipes shifts appliance efficiency, drain, glow tint, and ambient emissions.</text>
+    <table>
+      <caption>Impurity Modifiers</caption>
+      <sortable>true</sortable>
+      <header>
+        <li>Aspect</li>
+        <li>Efficiency</li>
+        <li>Crematorium</li>
+        <li>Drain</li>
+        <li>Side Effects</li>
+      </header>
+      <rows>
+        <li><li><thing>TM_ManaCrystal_Pure</thing><text>Pure Mana</text></li><li>100%</li><li>100%</li><li>100%</li><li>Baseline (1200 W), no emissions or overload risk</li></li>
+        <li><li><thing>TM_ManaCrystal_Anima</thing><text>Anima Grace</text></li><li>110%</li><li>105%</li><li>85%</li><li>Boosted efficiency, lower drain, 0.02/pulse Anima emission</li></li>
+        <li><li><thing>TM_ManaCrystal_Wild</thing><text>Wild Surge</text></li><li>135%</li><li>135%</li><li>125%</li><li>8% overload risk per pulse, 0.025/pulse Wild emission</li></li>
+        <li><li><thing>TM_ManaCrystal_Necrotic</thing><text>Necrotic Miasma</text></li><li>85%</li><li>140%</li><li>110%</li><li>Fastest cremation (+40%), 0.035/pulse miasma leak</li></li>
+        <li><li><thing>TM_ManaCrystal_Void</thing><text>Void Haze</text></li><li>115%</li><li>120%</li><li>120%</li><li>High output and drain, 0.035/pulse Void leak</li></li>
+      </rows>
+    </table>
+    <tip>Filtering Walls strip dissolved impurities upstream if you want stable Pure Mana for Wild-prone generators.</tip>
+    <seeAlso>
+      <li>TM_AA_Codex_Overview</li>
+    </seeAlso>
+  </ICE.CodexCardDef>
+</Defs>

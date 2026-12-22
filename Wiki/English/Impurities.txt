@@ -1,0 +1,25 @@
+ID: rwom_aa_impurities
+Title: Aspect Impurity Reactions
+Description: How Pure, Anima Grace, Wild Surge, Necrotic Miasma, and Void Haze modify Aether Appliances.
+
+ENDTAGS
+
+#Dissolved Aether aspect impurities alter appliance efficiency, drain, glow tint, and ambient side effects:#
+
+#Pure Mana: Efficiency 100%, Crematorium 100%, Drain 100%. Baseline (1200 W generator), no emissions or overload risk.#
+
+#Anima Grace: Efficiency 110%, Crematorium 105%, Drain 85%. Boosted efficiency with lower drain and gentle Anima emission (0.02/pulse).#
+
+#Wild Surge: Efficiency 135%, Crematorium 135%, Drain 125%. Strongest boost, 8% overload chance per pulse, Wild emission (0.025/pulse).#
+
+#Necrotic Miasma: Efficiency 85%, Crematorium 140%, Drain 110%. Slower standard benches but fastest cremation (+40%), leaks miasma (0.035/pulse).#
+
+#Void Haze: Efficiency 115%, Crematorium 120%, Drain 120%. High output and drain, leaks Void Haze (0.035/pulse).#
+
+@TM_ManaCrystal_Pure@
+@TM_ManaCrystal_Anima@
+@TM_ManaCrystal_Wild@
+@TM_ManaCrystal_Necrotic@
+@TM_ManaCrystal_Void@
+
+~rwom_aa_overview~

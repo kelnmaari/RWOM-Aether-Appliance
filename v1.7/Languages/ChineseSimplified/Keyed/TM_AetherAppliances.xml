@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_AA_Inspect>以太：{0} | {1} ({2}/{3})&#10;{4}</TM_AA_Inspect>
+  <TM_AA_Status_Active>已加压（无视太阳耀斑）</TM_AA_Status_Active>
+  <TM_AA_Status_Unpressurized>无以太压力</TM_AA_Status_Unpressurized>
+  <TM_AA_Status_Off>已关闭</TM_AA_Status_Off>
+  <TM_AA_Status_Disabled>以太流系统已禁用</TM_AA_Status_Disabled>
+  <TM_AA_Imp_Pure>纯净魔力：100% 效率，标准消耗。</TM_AA_Imp_Pure>
+  <TM_AA_Imp_Anima>仙灵恩泽：110% 效率，-15% 消耗，安抚光环。</TM_AA_Imp_Anima>
+  <TM_AA_Imp_Wild>狂野以太：135% 效率，+25% 消耗，存在过载/电弧风险。</TM_AA_Imp_Wild>
+  <TM_AA_Imp_Necrotic>死灵瘴气：85% 效率，+10% 消耗，泄漏瘴气。</TM_AA_Imp_Necrotic>
+  <TM_AA_Imp_NecroticCrem>死灵瘴气：140% 火化速度，+10% 消耗，泄漏瘴气。</TM_AA_Imp_NecroticCrem>
+  <TM_AA_Imp_Void>虚空迷雾：115% 效率，+20% 消耗，泄漏虚空迷雾。</TM_AA_Imp_Void>
+</LanguageData>

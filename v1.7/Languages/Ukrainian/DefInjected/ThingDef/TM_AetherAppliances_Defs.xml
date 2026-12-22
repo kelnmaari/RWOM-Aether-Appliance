@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_AA_Smithy.label>ефірна кузня</TM_AA_Smithy.label>
+  <TM_AA_Smithy.description>Арканна ковальська станція, що живиться від труб стисненого ефіру замість електрики. Неуразлива до сонячних спалахів та ЕМІ. Підтримує всі рецепти кузні.</TM_AA_Smithy.description>
+  <TM_AA_Stove.label>ефірна плита</TM_AA_Stove.label>
+  <TM_AA_Stove.description>Чиста арканна плита з чотирма сапфіровими конфорками від труб стисненого ефіру. Неуразлива до сонячних спалахів і не утворює диму. Підтримує всі рецепти електроплити.</TM_AA_Stove.description>
+  <TM_AA_Smelter.label>ефірна плавильня</TM_AA_Smelter.label>
+  <TM_AA_Smelter.description>Потужна арканна тигельна плавильня на стисненому ефірі. Неуразлива до сонячних спалахів. Виплавляє метал із шлаку та переплавляє зброю й одяг.</TM_AA_Smelter.description>
+  <TM_AA_MachiningTable.label>ефірний слюсарний верстат</TM_AA_MachiningTable.label>
+  <TM_AA_MachiningTable.description>Точний фрезерно-складальний верстат на каналах стисненого ефіру. Неуразливий до сонячних спалахів. Підтримує всі рецепти слюсарного верстата.</TM_AA_MachiningTable.description>
+  <TM_AA_Crematorium.label>ефірний крематорій</TM_AA_Crematorium.label>
+  <TM_AA_Crematorium.description>Арканна камера спалювання на стисненому ефірі. Неуразлива до сонячних спалахів. Працює на 40% швидше за подачі Некротичних міазм.</TM_AA_Crematorium.description>
+  <TM_AA_Refinery.label>ефірний завод хімпалива</TM_AA_Refinery.label>
+  <TM_AA_Refinery.description>Арканна перегінна установка, що виробляє хімпаливо з деревини або органіки за допомогою стисненого ефіру. Неуразлива до сонячних спалахів.</TM_AA_Refinery.description>
+  <TM_AA_StandingLamp.label>ефірна лампа</TM_AA_StandingLamp.label>
+  <TM_AA_StandingLamp.description>Витончений ліхтар зі сланцевої сталі, що світиться завдяки стисненому ефіру. Неуразливий до сонячних спалахів. Колір світіння змінюється за наявності домішок в ефірі.</TM_AA_StandingLamp.description>
+  <TM_AA_WallLamp.label>настінна ефірна лампа</TM_AA_WallLamp.label>
+  <TM_AA_WallLamp.description>Настінний сапфіровий ефірний світильник, що освітлює коридори без споживання електрики. Неуразливий до сонячних спалахів.</TM_AA_WallLamp.description>
+  <TM_AA_FloodLight.label>ефірний прожектор</TM_AA_FloodLight.label>
+  <TM_AA_FloodLight.description>Широкопроменевий сапфіровий арканний прожектор, що освітлює великі подвір’я та майстерні. Неуразливий до сонячних спалахів.</TM_AA_FloodLight.description>
+  <TM_AA_SunLamp.label>ефірна лампа росту</TM_AA_SunLamp.label>
+  <TM_AA_SunLamp.description>Потужний сапфіровий випромінювач на трубах стисненого ефіру, достатньо яскравий для вирощування рослин у приміщенні. Неуразливий до сонячних спалахів. Автоматично вимикається на ніч.</TM_AA_SunLamp.description>
+  <TM_AA_Heater.label>ефірний обігрівач</TM_AA_Heater.label>
+  <TM_AA_Heater.description>Перетворює стиснений ефір на чисте променисте тепло. Неуразливий до сонячних спалахів та ЕМІ. Ефективність залежить від розчинених в ефірі домішок.</TM_AA_Heater.description>
+  <TM_AA_Cooler.label>ефірний кондиціонер</TM_AA_Cooler.label>
+  <TM_AA_Cooler.description>Вбудований у стіну арканний теплообмінник на стисненому ефірі. Охолоджує один бік і відводить надлишкове тепло позаду. Неуразливий до сонячних спалахів.</TM_AA_Cooler.description>
+  <TM_AA_Generator.label>ефірний генератор</TM_AA_Generator.label>
+  <TM_AA_Generator.description>Перетворює стиснений ефір із підключених труб безпосередньо на стабільну електрику колонії (1200 Вт на Чистій мані). Вихід залежить від розчинених домішок: Благодать Аніми підвищує віддачу та зменшує витрату, а Дикий ефір дає +35% потужності з ризиком перевантаження.</TM_AA_Generator.description>
+  <TM_AA_FabricationBench.label>ефірний верстат виготовлення</TM_AA_FabricationBench.label>
+  <TM_AA_FabricationBench.description>Широкий точний арканний верстат із двома шарнірними латунними маніпуляторами на стисненому ефірі. Неуразливий до сонячних спалахів та ЕМІ. Підтримує всі рецепти верстата виготовлення.</TM_AA_FabricationBench.description>
+  <TM_AA_HiTechResearchBench.label>ефірний високотехнологічний стіл</TM_AA_HiTechResearchBench.label>
+  <TM_AA_HiTechResearchBench.description>Арканний лабораторний стіл зі світним ефірним дисплеєм, латунною оптикою та трубками реагентів. Неуразливий до сонячних спалахів. Підключається до звичайного та ефірного мультианалізаторів.</TM_AA_HiTechResearchBench.description>
+  <TM_AA_MultiAnalyzer.label>ефірний мультианалізатор</TM_AA_MultiAnalyzer.label>
+  <TM_AA_MultiAnalyzer.description>Сапфірова призма в кільцях астролябії на стисненому ефірі. Прискорює дослідження на сусідніх звичайних та ефірних високотехнологічних столах на +10%, навіть під час сонячних спалахів.</TM_AA_MultiAnalyzer.description>
+  <TM_AA_ShipLandingBeacon.label>ефірний посадковий маяк</TM_AA_ShipLandingBeacon.label>
+  <TM_AA_ShipLandingBeacon.description>Посилений маркер посадкового майданчика з яскравим сапфіровим променем від труб стисненого ефіру. Спрямовує дружні космічні кораблі навіть під час сонячних спалахів.</TM_AA_ShipLandingBeacon.description>
+  <TM_AA_PonderingOrb.label>сфера споглядання</TM_AA_PonderingOrb.label>
+  <TM_AA_PonderingOrb.description>Орнаментований сталевий постамент-кігті зі світною ефірною сферою, всередині якої кружляють мініатюрні зорі. Колоністи (включно з пацієнтами на сусідніх ліжках) можуть споглядати сферу для відпочинку навіть під час сонячних спалахів.</TM_AA_PonderingOrb.description>
+  <TM_AA_GroundPenetratingScanner.label>ефірний геосканер</TM_AA_GroundPenetratingScanner.label>
+  <TM_AA_GroundPenetratingScanner.description>Сонарний арканний сканер на трубах стисненого ефіру. Знаходить глибокі підземні поклади корисних копалин без електрики та залишається неуразливим до сонячних спалахів.</TM_AA_GroundPenetratingScanner.description>
+  <TM_AA_LongRangeMineralScanner.label>ефірний сканер далеких покладів</TM_AA_LongRangeMineralScanner.label>
+  <TM_AA_LongRangeMineralScanner.description>Похила кристалічна антена на трубах стисненого ефіру. Виявляє віддалені поклади мінералів на мапі світу без електрики та не боїться сонячних спалахів.</TM_AA_LongRangeMineralScanner.description>
+  <TM_AA_DeepDrill.label>ефірний глибинний бур</TM_AA_DeepDrill.label>
+  <TM_AA_DeepDrill.description>Триножний гірничий бур із двома сапфіровими циліндрами тиску. Видобуває глибокі підземні копалини без електрики та залишається неуразливим до сонячних спалахів.</TM_AA_DeepDrill.description>
+</LanguageData>
