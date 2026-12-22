@@ -1,6 +1,40 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
+  <!-- ==================== Designation Category ==================== -->
+
+  <DesignationCategoryDef>
+    <defName>TM_RWoM_Appliances</defName>
+    <label>RWoM Aether</label>
+    <order>197</order>
+    <specialDesignatorClasses>
+      <li>Designator_Cancel</li>
+      <li>Designator_Deconstruct</li>
+    </specialDesignatorClasses>
+  </DesignationCategoryDef>
+
+  <!-- ==================== Dropdown Groups ==================== -->
+
+  <DesignatorDropdownGroupDef>
+    <defName>TM_AA_DD_Workbenches</defName>
+    <label>aether workbenches</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>TM_AA_DD_Lights</defName>
+    <label>aether lights</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>TM_AA_DD_Climate</defName>
+    <label>aether climate</label>
+  </DesignatorDropdownGroupDef>
+
+  <DesignatorDropdownGroupDef>
+    <defName>TM_AA_DD_Scanners</defName>
+    <label>aether scanners &amp; drill</label>
+  </DesignatorDropdownGroupDef>
+
   <!-- ==================== Shared Base ==================== -->
 
   <ThingDef Name="TM_AA_BuildingBase" Abstract="True">
@@ -14,7 +48,7 @@
     <repairEffect>Repair</repairEffect>
     <leaveResourcesWhenKilled>true</leaveResourcesWhenKilled>
     <filthLeaving>Filth_RubbleBuilding</filthLeaving>
-    <designationCategory>TM_RWoM</designationCategory>
+    <designationCategory>TM_RWoM_Appliances</designationCategory>
     <constructEffect>ConstructMetal</constructEffect>
     <minifiedDef>MinifiedThing</minifiedDef>
     <thingCategories>
@@ -27,6 +61,7 @@
 
   <ThingDef Name="TM_AA_WorkTableBase" ParentName="TM_AA_BuildingBase" Abstract="True">
     <thingClass>TorannMagic.AetherAppliances.Building_AetherWorkTable</thingClass>
+    <designatorDropdown>TM_AA_DD_Workbenches</designatorDropdown>
     <altitudeLayer>Building</altitudeLayer>
     <passability>PassThroughOnly</passability>
     <pathCost>50</pathCost>
@@ -412,6 +447,7 @@
 
   <ThingDef ParentName="TM_AA_BuildingBase">
     <defName>TM_AA_StandingLamp</defName>
+    <designatorDropdown>TM_AA_DD_Lights</designatorDropdown>
     <label>aether lamp</label>
     <description>A sleek slate-steel lantern glowing with pressurized Aether. Immune to solar flares. Glow color shifts when fed impurity-rich Aether.</description>
     <graphicData>
@@ -458,6 +494,7 @@
 
   <ThingDef ParentName="TM_AA_BuildingBase">
     <defName>TM_AA_WallLamp</defName>
+    <designatorDropdown>TM_AA_DD_Lights</designatorDropdown>
     <label>aether wall lamp</label>
     <description>A wall-mounted sapphire Aether sconce that lights corridors without consuming electricity. Immune to solar flares.</description>
     <rotatable>true</rotatable>
@@ -517,6 +554,7 @@
 
   <ThingDef ParentName="TM_AA_BuildingBase">
     <defName>TM_AA_FloodLight</defName>
+    <designatorDropdown>TM_AA_DD_Lights</designatorDropdown>
     <label>aether floodlight</label>
     <description>A wide-beam sapphire arcane projector that illuminates large courtyards and workshops. Immune to solar flares.</description>
     <graphicData>
@@ -559,6 +597,7 @@
 
   <ThingDef ParentName="TM_AA_BuildingBase">
     <defName>TM_AA_SunLamp</defName>
+    <designatorDropdown>TM_AA_DD_Lights</designatorDropdown>
     <label>aether sun lamp</label>
     <description>A high-intensity sapphire emitter bright enough to grow crops indoors using pressurized Aether pipes. Immune to solar flares. Automatically rests at night.</description>
     <graphicData>
@@ -609,6 +648,7 @@
 
   <ThingDef ParentName="TM_AA_BuildingBase">
     <defName>TM_AA_Heater</defName>
+    <designatorDropdown>TM_AA_DD_Climate</designatorDropdown>
     <label>aether heater</label>
     <description>Converts pressurized Aether into clean radiant heat. Immune to solar flares and EMP bursts. Efficiency scales with dissolved Aether impurities.</description>
     <thingClass>TorannMagic.AetherAppliances.Building_AetherHeater</thingClass>
@@ -659,6 +699,7 @@
 
   <ThingDef ParentName="TM_AA_BuildingBase">
     <defName>TM_AA_Cooler</defName>
+    <designatorDropdown>TM_AA_DD_Climate</designatorDropdown>
     <label>aether cooler</label>
     <description>A wall-embedded arcane heat exchanger powered by pressurized Aether. Chills one side while venting waste heat behind. Immune to solar flares.</description>
     <thingClass>TorannMagic.AetherAppliances.Building_AetherCooler</thingClass>
@@ -782,6 +823,520 @@
         <alwaysHighLoad>true</alwaysHighLoad>
       </li>
     </comps>
+  </ThingDef>
+
+  <!-- ==================== 5. Advanced Workstations & Research (1.1) ==================== -->
+
+  <ThingDef ParentName="TM_AA_WorkTableBase">
+    <defName>TM_AA_FabricationBench</defName>
+    <label>aether fabrication bench</label>
+    <description>A wide precision arcane assembly bench equipped with dual articulated brass manipulators driven by pressurized Aether. Immune to solar flares and EMP bursts. Supports all fabrication bench recipes.</description>
+    <graphicData>
+      <texPath>Buildings/AetherAppliances/AetherFabricationBench</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(5.2,2.4)</drawSize>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <size>(5,2)</size>
+    <costList>
+      <Steel>220</Steel>
+      <RawMagicyte>45</RawMagicyte>
+      <ComponentIndustrial>10</ComponentIndustrial>
+      <ComponentSpacer>2</ComponentSpacer>
+    </costList>
+    <statBases>
+      <WorkToBuild>5500</WorkToBuild>
+      <MaxHitPoints>260</MaxHitPoints>
+      <Flammability>0.2</Flammability>
+      <Cleanliness>-2</Cleanliness>
+      <Mass>95</Mass>
+      <WorkTableWorkSpeedFactor>1.0</WorkTableWorkSpeedFactor>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Breakdownable" />
+      <li Class="CompProperties_Glower">
+        <glowRadius>5</glowRadius>
+        <glowColor>(94,200,255,0)</glowColor>
+      </li>
+      <li Class="CompProperties_AffectedByFacilities">
+        <linkableFacilities>
+          <li>ToolCabinet</li>
+        </linkableFacilities>
+      </li>
+      <li Class="TorannMagic.AetherAppliances.CompProperties_AetherConsumer">
+        <maxBufferUnits>75</maxBufferUnits>
+        <baseDrainPerSecond>0.18</baseDrainPerSecond>
+        <standbyDrainFraction>0.12</standbyDrainFraction>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>TM_AetherEngineering</li>
+      <li>Fabrication</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_AA_BuildingBase">
+    <defName>TM_AA_HiTechResearchBench</defName>
+    <designatorDropdown>TM_AA_DD_Workbenches</designatorDropdown>
+    <label>aether hi-tech research bench</label>
+    <description>An arcane laboratory desk fitted with a luminous Aether display, brass optics, and pressurized reagent tubes. Immune to solar flares. Links to both vanilla and Aether Multi-Analyzers.</description>
+    <thingClass>Building_ResearchBench</thingClass>
+    <graphicData>
+      <texPath>Buildings/AetherAppliances/AetherHiTechResearchBench</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(5.2,2.4)</drawSize>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <size>(5,2)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <surfaceType>Item</surfaceType>
+    <canOverlapZones>false</canOverlapZones>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <tickerType>Normal</tickerType>
+    <costList>
+      <Steel>260</Steel>
+      <Plasteel>40</Plasteel>
+      <RawMagicyte>40</RawMagicyte>
+      <ComponentIndustrial>8</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <WorkToBuild>5200</WorkToBuild>
+      <MaxHitPoints>250</MaxHitPoints>
+      <Flammability>0.3</Flammability>
+      <ResearchSpeedFactor>1.0</ResearchSpeedFactor>
+      <Mass>90</Mass>
+    </statBases>
+    <building>
+      <workTableRoomRole>Laboratory</workTableRoomRole>
+      <workTableNotInRoomRoleFactor>0.8</workTableNotInRoomRoleFactor>
+    </building>
+    <placeWorkers>
+      <li>PlaceWorker_ShowFacilitiesConnections</li>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+      <li>PlaceWorker_DrawLinesToBookcasesInRoom</li>
+    </placeWorkers>
+    <comps>
+      <li Class="CompProperties_ReportWorkSpeed">
+        <workSpeedStat>ResearchSpeedFactor</workSpeedStat>
+      </li>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Glower">
+        <glowRadius>4.5</glowRadius>
+        <glowColor>(94,200,255,0)</glowColor>
+      </li>
+      <li Class="CompProperties_AffectedByFacilities">
+        <linkableFacilities>
+          <li>MultiAnalyzer</li>
+          <li>TM_AA_MultiAnalyzer</li>
+        </linkableFacilities>
+      </li>
+      <li Class="TorannMagic.AetherAppliances.CompProperties_AetherConsumer">
+        <maxBufferUnits>60</maxBufferUnits>
+        <baseDrainPerSecond>0.14</baseDrainPerSecond>
+        <standbyDrainFraction>0.12</standbyDrainFraction>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>TM_AetherEngineering</li>
+      <li>MicroelectronicsBasics</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_AA_BuildingBase">
+    <defName>TM_AA_MultiAnalyzer</defName>
+    <designatorDropdown>TM_AA_DD_Workbenches</designatorDropdown>
+    <label>aether multi-analyzer</label>
+    <description>An astrolabe-ringed sapphire prism powered by pressurized Aether pipes. Boosts research speed of nearby vanilla and Aether hi-tech research benches by +10%, even during solar flares.</description>
+    <graphicData>
+      <texPath>Buildings/AetherAppliances/AetherMultiAnalyzer</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.1,2.1)</drawSize>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <size>(2,2)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>45</pathCost>
+    <fillPercent>0.55</fillPercent>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <tickerType>Normal</tickerType>
+    <canOverlapZones>false</canOverlapZones>
+    <costList>
+      <Steel>45</Steel>
+      <Plasteel>50</Plasteel>
+      <Gold>20</Gold>
+      <RawMagicyte>35</RawMagicyte>
+      <ComponentIndustrial>5</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <WorkToBuild>10000</WorkToBuild>
+      <MaxHitPoints>220</MaxHitPoints>
+      <Flammability>0.2</Flammability>
+      <Mass>48</Mass>
+    </statBases>
+    <placeWorkers>
+      <li>PlaceWorker_ShowFacilitiesConnections</li>
+    </placeWorkers>
+    <comps>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Glower">
+        <glowRadius>4</glowRadius>
+        <glowColor>(94,200,255,0)</glowColor>
+      </li>
+      <li Class="CompProperties_Facility">
+        <statOffsets>
+          <ResearchSpeedFactor>0.1</ResearchSpeedFactor>
+        </statOffsets>
+        <maxSimultaneous>1</maxSimultaneous>
+      </li>
+      <li Class="TorannMagic.AetherAppliances.CompProperties_AetherConsumer">
+        <maxBufferUnits>55</maxBufferUnits>
+        <baseDrainPerSecond>0.10</baseDrainPerSecond>
+        <alwaysHighLoad>true</alwaysHighLoad>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>TM_AetherEngineering</li>
+      <li>MultiAnalyzer</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <!-- ==================== 6. Ship Beacon & Arcane Recreation (1.1) ==================== -->
+
+  <ThingDef ParentName="TM_AA_BuildingBase" MayRequire="Ludeon.RimWorld.Royalty">
+    <defName>TM_AA_ShipLandingBeacon</defName>
+    <designatorDropdown>TM_AA_DD_Lights</designatorDropdown>
+    <label>aether ship landing beacon</label>
+    <description>A reinforced landing pad marker projecting a bright sapphire beacon from pressurized Aether pipes. Guides friendly spacecraft even during solar flares.</description>
+    <graphicData>
+      <texPath>Buildings/AetherAppliances/AetherShipLandingBeacon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.05,1.05)</drawSize>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>14</pathCost>
+    <fillPercent>0.25</fillPercent>
+    <tickerType>Rare</tickerType>
+    <costList>
+      <Steel>35</Steel>
+      <RawMagicyte>12</RawMagicyte>
+      <ComponentIndustrial>1</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <WorkToBuild>900</WorkToBuild>
+      <MaxHitPoints>100</MaxHitPoints>
+      <Flammability>0.2</Flammability>
+      <Mass>10</Mass>
+    </statBases>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <placeWorkers>
+      <li>PlaceWorker_ShipLandingBeacon</li>
+    </placeWorkers>
+    <comps>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Breakdownable" />
+      <li Class="CompProperties_Glower">
+        <glowRadius>3</glowRadius>
+        <glowColor>(110,225,255,0)</glowColor>
+      </li>
+      <li Class="CompProperties_ShipLandingBeacon">
+        <edgeLengthRange>9~25</edgeLengthRange>
+        <landingAreaTerrainSupport>Light</landingAreaTerrainSupport>
+      </li>
+      <li Class="TorannMagic.AetherAppliances.CompProperties_AetherConsumer">
+        <maxBufferUnits>20</maxBufferUnits>
+        <baseDrainPerSecond>0.03</baseDrainPerSecond>
+        <alwaysHighLoad>true</alwaysHighLoad>
+        <emitImpurityWhenActive>false</emitImpurityWhenActive>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_AA_BuildingBase">
+    <defName>TM_AA_PonderingOrb</defName>
+    <label>pondering orb</label>
+    <description>An ornate slate-steel claw pedestal cradling a luminous Aether crystal sphere swirling with miniature starlight. Colonists (including patients in nearby beds) can ponder the orb for rich recreation even during solar flares.</description>
+    <graphicData>
+      <texPath>Buildings/AetherAppliances/AetherPonderingOrb</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.15,1.15)</drawSize>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>25</pathCost>
+    <fillPercent>0.35</fillPercent>
+    <rotatable>true</rotatable>
+    <tickerType>Rare</tickerType>
+    <costList>
+      <Steel>45</Steel>
+      <Silver>40</Silver>
+      <RawMagicyte>25</RawMagicyte>
+      <TM_ManaCrystal_Pure>2</TM_ManaCrystal_Pure>
+    </costList>
+    <statBases>
+      <WorkToBuild>2400</WorkToBuild>
+      <MaxHitPoints>110</MaxHitPoints>
+      <Flammability>0.1</Flammability>
+      <Beauty>12</Beauty>
+      <JoyGainFactor>1.4</JoyGainFactor>
+      <Mass>12</Mass>
+    </statBases>
+    <thingCategories>
+      <li>BuildingsJoy</li>
+    </thingCategories>
+    <building>
+      <joyKind>Television</joyKind>
+      <spawnedConceptLearnOpportunity>TVForSickPeople</spawnedConceptLearnOpportunity>
+      <boughtConceptLearnOpportunity>TVForSickPeople</boughtConceptLearnOpportunity>
+      <watchBuildingStandDistanceRange>2~5</watchBuildingStandDistanceRange>
+      <watchBuildingStandRectWidth>5</watchBuildingStandRectWidth>
+      <watchBuildingInSameRoom>true</watchBuildingInSameRoom>
+      <effectWatching>WatchingTelevision</effectWatching>
+    </building>
+    <placeWorkers>
+      <li>PlaceWorker_WatchArea</li>
+    </placeWorkers>
+    <comps>
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Glower">
+        <glowRadius>6</glowRadius>
+        <glowColor>(120,210,255,0)</glowColor>
+      </li>
+      <li Class="TorannMagic.AetherAppliances.CompProperties_AetherConsumer">
+        <maxBufferUnits>25</maxBufferUnits>
+        <baseDrainPerSecond>0.035</baseDrainPerSecond>
+        <alwaysHighLoad>true</alwaysHighLoad>
+        <emitImpurityWhenActive>false</emitImpurityWhenActive>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <!-- ==================== 7. Aether Scanners & Deep Drill (1.1) ==================== -->
+
+  <ThingDef ParentName="TM_AA_BuildingBase">
+    <defName>TM_AA_GroundPenetratingScanner</defName>
+    <designatorDropdown>TM_AA_DD_Scanners</designatorDropdown>
+    <label>aether ground-penetrating scanner</label>
+    <description>A sonar-enhanced arcane array powered by pressurized Aether pipes. Locates deep underground mineral deposits without electricity and remains immune to solar flares.</description>
+    <graphicData>
+      <texPath>Buildings/AetherAppliances/AetherGroundPenetratingScanner</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3.2,3.2)</drawSize>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <size>(3,3)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.6</fillPercent>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,2)</interactionCellOffset>
+    <canOverlapZones>false</canOverlapZones>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <tickerType>Normal</tickerType>
+    <costList>
+      <Steel>160</Steel>
+      <RawMagicyte>45</RawMagicyte>
+      <ComponentIndustrial>4</ComponentIndustrial>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <statBases>
+      <WorkToBuild>5500</WorkToBuild>
+      <MaxHitPoints>260</MaxHitPoints>
+      <Flammability>0.2</Flammability>
+      <Mass>65</Mass>
+    </statBases>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <placeWorkers>
+      <li>PlaceWorker_NotUnderRoof</li>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <comps>
+      <li Class="CompProperties_Forbiddable" />
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Breakdownable" />
+      <li Class="CompProperties_Glower">
+        <glowRadius>4</glowRadius>
+        <glowColor>(94,200,255,0)</glowColor>
+      </li>
+      <li Class="CompProperties_ScannerMineralsDeep">
+        <scanSpeedStat>ResearchSpeed</scanSpeedStat>
+        <scanFindMtbDays>3</scanFindMtbDays>
+        <scanFindGuaranteedDays>6</scanFindGuaranteedDays>
+        <soundWorking>ScannerGroundPenetrating_Ambience</soundWorking>
+      </li>
+      <li Class="TorannMagic.AetherAppliances.CompProperties_AetherConsumer">
+        <maxBufferUnits>80</maxBufferUnits>
+        <baseDrainPerSecond>0.24</baseDrainPerSecond>
+        <standbyDrainFraction>0.12</standbyDrainFraction>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>TM_AetherEngineering</li>
+      <li>GroundPenetratingScanner</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_AA_BuildingBase">
+    <defName>TM_AA_LongRangeMineralScanner</defName>
+    <designatorDropdown>TM_AA_DD_Scanners</designatorDropdown>
+    <label>aether long-range mineral scanner</label>
+    <description>A tilted crystalline dish array fed by pressurized Aether pipes. Detects distant mineral lumps on the world map without electricity and remains immune to solar flares.</description>
+    <graphicData>
+      <texPath>Buildings/AetherAppliances/AetherLongRangeMineralScanner</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(3.2,3.2)</drawSize>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <size>(3,3)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.6</fillPercent>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,2)</interactionCellOffset>
+    <canOverlapZones>false</canOverlapZones>
+    <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+    <tickerType>Normal</tickerType>
+    <costList>
+      <Steel>200</Steel>
+      <RawMagicyte>50</RawMagicyte>
+      <ComponentIndustrial>6</ComponentIndustrial>
+      <ComponentSpacer>2</ComponentSpacer>
+    </costList>
+    <statBases>
+      <WorkToBuild>6000</WorkToBuild>
+      <MaxHitPoints>260</MaxHitPoints>
+      <Flammability>0.2</Flammability>
+      <Mass>70</Mass>
+    </statBases>
+    <thingCategories>
+      <li>BuildingsMisc</li>
+    </thingCategories>
+    <placeWorkers>
+      <li>PlaceWorker_NotUnderRoof</li>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+    </placeWorkers>
+    <comps>
+      <li Class="CompProperties_Forbiddable" />
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_Breakdownable" />
+      <li Class="CompProperties_Glower">
+        <glowRadius>4</glowRadius>
+        <glowColor>(94,200,255,0)</glowColor>
+      </li>
+      <li Class="CompProperties_LongRangeMineralScanner">
+        <scanSpeedStat>ResearchSpeed</scanSpeedStat>
+        <scanFindMtbDays>4</scanFindMtbDays>
+        <scanFindGuaranteedDays>8</scanFindGuaranteedDays>
+        <soundWorking>ScannerLongRangeMineral_Ambience</soundWorking>
+      </li>
+      <li Class="TorannMagic.AetherAppliances.CompProperties_AetherConsumer">
+        <maxBufferUnits>80</maxBufferUnits>
+        <baseDrainPerSecond>0.24</baseDrainPerSecond>
+        <standbyDrainFraction>0.12</standbyDrainFraction>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>TM_AetherEngineering</li>
+      <li>LongRangeMineralScanner</li>
+    </researchPrerequisites>
+  </ThingDef>
+
+  <ThingDef ParentName="TM_AA_BuildingBase">
+    <defName>TM_AA_DeepDrill</defName>
+    <designatorDropdown>TM_AA_DD_Scanners</designatorDropdown>
+    <label>aether deep drill</label>
+    <description>A tripod mining drill with twin pressurized sapphire cylinders. Extracts deep underground minerals without electricity and stays immune to solar flares.</description>
+    <graphicData>
+      <texPath>Buildings/AetherAppliances/AetherDeepDrill</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.2,1.2)</drawSize>
+    </graphicData>
+    <size>(1,1)</size>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>50</pathCost>
+    <fillPercent>0.5</fillPercent>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+    <terrainAffordanceNeeded>Medium</terrainAffordanceNeeded>
+    <tickerType>Normal</tickerType>
+    <specialDisplayRadius>2.6</specialDisplayRadius>
+    <costList>
+      <Steel>100</Steel>
+      <RawMagicyte>20</RawMagicyte>
+      <ComponentIndustrial>2</ComponentIndustrial>
+    </costList>
+    <statBases>
+      <WorkToBuild>4000</WorkToBuild>
+      <MaxHitPoints>220</MaxHitPoints>
+      <Flammability>0.2</Flammability>
+      <Mass>30</Mass>
+    </statBases>
+    <building>
+      <uninstallWork>1800</uninstallWork>
+      <buildingTags>
+        <li>Production</li>
+      </buildingTags>
+      <destroySound>BuildingDestroyed_Metal_Small</destroySound>
+    </building>
+    <placeWorkers>
+      <li>PlaceWorker_DeepDrill</li>
+      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+      <li>PlaceWorker_InvalidOverSubstructure</li>
+    </placeWorkers>
+    <comps>
+      <li Class="CompProperties_Forbiddable" />
+      <li Class="CompProperties_Flickable" />
+      <li Class="CompProperties_DeepDrill" />
+      <li Class="CompProperties_CreatesInfestations" />
+      <li Class="TorannMagic.AetherAppliances.CompProperties_AetherConsumer">
+        <maxBufferUnits>45</maxBufferUnits>
+        <baseDrainPerSecond>0.12</baseDrainPerSecond>
+        <standbyDrainFraction>0.10</standbyDrainFraction>
+      </li>
+    </comps>
+    <researchPrerequisites>
+      <li>TM_AetherEngineering</li>
+      <li>DeepDrilling</li>
+    </researchPrerequisites>
   </ThingDef>
 
 </Defs>

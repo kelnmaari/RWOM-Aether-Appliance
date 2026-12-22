@@ -91,4 +91,36 @@
       </value>
     </match>
   </Operation>
+
+  <!-- Stage 3: Mirror FabricationBench recipes & ThingDef recipeMaker onto TM_AA_FabricationBench -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[recipeUsers/li='FabricationBench' and not(recipeUsers/li='TM_AA_FabricationBench')]/recipeUsers</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/RecipeDef[recipeUsers/li='FabricationBench' and not(recipeUsers/li='TM_AA_FabricationBench')]/recipeUsers</xpath>
+      <value>
+        <li>TM_AA_FabricationBench</li>
+      </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[recipeMaker/recipeUsers/li='FabricationBench' and not(recipeMaker/recipeUsers/li='TM_AA_FabricationBench')]/recipeMaker/recipeUsers</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[recipeMaker/recipeUsers/li='FabricationBench' and not(recipeMaker/recipeUsers/li='TM_AA_FabricationBench')]/recipeMaker/recipeUsers</xpath>
+      <value>
+        <li>TM_AA_FabricationBench</li>
+      </value>
+    </match>
+  </Operation>
+
+  <!-- Allow vanilla HiTechResearchBench to link with Aether Multi-Analyzer -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName='HiTechResearchBench']/comps/li[@Class='CompProperties_AffectedByFacilities']/linkableFacilities[not(li='TM_AA_MultiAnalyzer')]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName='HiTechResearchBench']/comps/li[@Class='CompProperties_AffectedByFacilities']/linkableFacilities</xpath>
+      <value>
+        <li>TM_AA_MultiAnalyzer</li>
+      </value>
+    </match>
+  </Operation>
 </Patch>

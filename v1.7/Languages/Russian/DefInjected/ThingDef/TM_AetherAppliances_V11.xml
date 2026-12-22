@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_AA_FabricationBench.label>эфирный верстак изготовления</TM_AA_FabricationBench.label>
+  <TM_AA_FabricationBench.description>Широкий точный арканный верстак с двумя шарнирными латунными манипуляторами на сжатом эфире. Неуязвим к солнечным вспышкам и ЭМИ. Поддерживает все рецепты верстака изготовления.</TM_AA_FabricationBench.description>
+  <TM_AA_HiTechResearchBench.label>эфирный высокотехнологичный стол</TM_AA_HiTechResearchBench.label>
+  <TM_AA_HiTechResearchBench.description>Арканный лабораторный стол со светящимся эфирным дисплеем, латунной оптикой и трубками реагентов. Неуязвим к солнечным вспышкам. Подключается к обычному и эфирному мультианализаторам.</TM_AA_HiTechResearchBench.description>
+  <TM_AA_MultiAnalyzer.label>эфирный мультианализатор</TM_AA_MultiAnalyzer.label>
+  <TM_AA_MultiAnalyzer.description>Сапфировая призма в кольцах астролябии на сжатом эфире. Ускоряет исследования на ближайших обычных и эфирных столах на +10%, даже во время солнечных вспышек.</TM_AA_MultiAnalyzer.description>
+  <TM_AA_ShipLandingBeacon.label>эфирный посадочный маяк</TM_AA_ShipLandingBeacon.label>
+  <TM_AA_ShipLandingBeacon.description>Усиленный маркер посадочной площадки с ярким сапфировым лучом от эфирных труб. Направляет дружественные корабли даже при солнечных вспышках.</TM_AA_ShipLandingBeacon.description>
+  <TM_AA_PonderingOrb.label>сфера созерцания</TM_AA_PonderingOrb.label>
+  <TM_AA_PonderingOrb.description>Украшенный стальной постамент-когти со светящейся эфирной сферой, внутри которой кружатся миниатюрные звёзды. Колонисты (включая пациентов в кроватях) могут созерцать сферу для отдыха даже во время солнечных вспышек.</TM_AA_PonderingOrb.description>
+  <TM_AA_GroundPenetratingScanner.label>эфирный геосканер</TM_AA_GroundPenetratingScanner.label>
+  <TM_AA_GroundPenetratingScanner.description>Сонарный арканный сканер на сжатом эфире. Находит глубокие подземные залежи без электричества и не боится солнечных вспышек.</TM_AA_GroundPenetratingScanner.description>
+  <TM_AA_LongRangeMineralScanner.label>эфирный сканер дальних залежей</TM_AA_LongRangeMineralScanner.label>
+  <TM_AA_LongRangeMineralScanner.description>Наклонная кристаллическая антенна на сжатом эфире. Обнаруживает отдалённые залежи на карте мира без электричества и не боится солнечных вспышек.</TM_AA_LongRangeMineralScanner.description>
+  <TM_AA_DeepDrill.label>эфирный глубинный бур</TM_AA_DeepDrill.label>
+  <TM_AA_DeepDrill.description>Треножный горный бур с двумя сапфировыми цилиндрами давления. Добывает подземные ресурсы без электричества и не боится солнечных вспышек.</TM_AA_DeepDrill.description>
+</LanguageData>
