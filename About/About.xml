@@ -24,14 +24,37 @@
     <li>huginn.rwom.core</li>
     <li>Torann.ARimworldOfMagic</li>
   </loadAfter>
-  <description>Aether-powered analogues of vanilla RimWorld electrical workbenches, lighting, climate control, and an Aether Generator that converts pressurized Aether pipe networks into electricity.
+  <description>[b]WORK IN PROGRESS[/b]
 
-FEATURES
-- Solar-flare and EMP immune Aether appliances fed directly by RWoM pressurized Aether pipes (or a gentle ambient trickle when unpiped).
-- Full vanilla workbench recipe parity (including modded recipes that target Electric Smithy, Electric Stove, Electric Smelter, Machining Table, Biofuel Refinery, or Electric Crematorium).
-- Aether Generator (2x2) converting piped Aether directly into colony electricity.
-- Impurity reactions: Pure Mana (baseline), Anima Grace (+efficiency, reduced drain), Wild Surge (high boost with overload/discharge risk), Necrotic Miasma (slower except faster cremation, leaks miasma), Void Haze (+output, leaks dread haze).
-- Respects RWoM's enableAetherFlow setting and highlights connected Aether conduits when selected.
+[h1]RWoM: Aether Appliances[/h1]
+Aether-powered analogues of vanilla RimWorld electrical buildings, plus an Aether Generator that bridges pressurized Aether pipe networks straight into colony electricity.
 
-Requires A RimWorld of Magic: Aetheric with the IAetherPipeConsumer API.</description>
+[h2]Key Features[/h2]
+[list]
+[*][b]Solar-flare and EMP immune[/b] - runs directly off pressurized RWoM Aether pipes (no electrical grid required).
+[*][b]Clean Architect integration[/b] - lives in its own [b]RWoM Aether[/b] tab with [b]6 tidy slots[/b] covering all [b]21 buildings[/b] via vanilla dropdown groups.
+[*][b]Full recipe and facility parity[/b] - automatically mirrors vanilla and modded recipes targeting Electric Smithy, Electric Stove, Electric Smelter, Machining Table, Biofuel Refinery, Electric Crematorium, and Fabrication Bench. Bidirectional Multi-Analyzer linking with vanilla Hi-Tech Research Benches.
+[*][b]Impurity reactions[/b] - Pure Mana (100% baseline), Anima Grace (+10% efficiency, reduced drain), Wild Surge (+35% efficiency, overload/discharge risk), Necrotic Miasma (slower on standard benches, [b]140% speed[/b] on Aether Crematorium, leaks miasma), Void Haze (+15% efficiency, leaks void haze).
+[*][b]Wiki and Codex integration[/b] - supports RWoM's internal Grimoire Wiki (with impurity table), [b]ICE: Codex[/b], and [b]In-game wiki[/b].
+[*][b]Aether Flow toggle aware[/b] - follows RWoM's [i]enableAetherFlow[/i] setting and highlights connected Aether conduits when selected.
+[/list]
+
+[h2]Included Buildings (21)[/h2]
+[list]
+[*][b]Workbenches and Research (dropdown)[/b]: Aether Smithy, Aether Stove, Aether Smelter, Aether Machining Table, Aether Crematorium, Aether Refinery, Aether Fabrication Bench, Aether Hi-Tech Research Bench, Aether Multi-Analyzer.
+[*][b]Lighting and Beacon (dropdown)[/b]: Aether Lamp, Aether Wall Lamp, Aether Floodlight, Aether Sun Lamp, Aether Ship Landing Beacon [i](requires Royalty)[/i].
+[*][b]Climate Control (dropdown)[/b]: Aether Heater, Aether Cooler.
+[*][b]Scanners and Mining (dropdown)[/b]: Aether Ground-Penetrating Scanner, Aether Long-Range Mineral Scanner, Aether Deep Drill.
+[*][b]Power Bridge[/b]: Aether Generator (2x2 - converts piped Aether into 1200 W of colony electricity).
+[*][b]Recreation[/b]: Pondering Orb (arcane TV analogue for colonists and patients in nearby beds).
+[/list]
+
+[h2]Requirements and Languages[/h2]
+[list]
+[*]Requires [b]Harmony[/b] and [b]A RimWorld of Magic: Aetheric[/b] (with the IAetherPipeConsumer API and Aether Flow enabled).
+[*]Optional support for [b]Royalty[/b] (Aether Ship Landing Beacon), [b]ICE: Codex[/b], and [b]In-game wiki[/b].
+[*]Languages (9): English, Russian, Chinese (Simplified), Japanese, Portuguese, Portuguese (Brazilian), Spanish, Turkish, Ukrainian.
+[/list]
+
+[i]This addon is actively being expanded - balance, visuals, and additional appliances may be updated over time.[/i]</description>
 </ModMetaData>
