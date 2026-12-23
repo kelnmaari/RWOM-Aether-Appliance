@@ -123,4 +123,55 @@
       </value>
     </match>
   </Operation>
+
+  <!-- Register Aether workbenches in vanilla WorkGiverDefs so pawns actually work bills -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/WorkGiverDef[defName='DoBillsMakeWeapons']/fixedBillGiverDefs[not(li='TM_AA_Smithy')]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/WorkGiverDef[defName='DoBillsMakeWeapons']/fixedBillGiverDefs</xpath>
+      <value><li>TM_AA_Smithy</li></value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/WorkGiverDef[defName='DoBillsCook']/fixedBillGiverDefs[not(li='TM_AA_Stove')]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/WorkGiverDef[defName='DoBillsCook']/fixedBillGiverDefs</xpath>
+      <value><li>TM_AA_Stove</li></value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/WorkGiverDef[defName='DoBillsSmelter']/fixedBillGiverDefs[not(li='TM_AA_Smelter')]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/WorkGiverDef[defName='DoBillsSmelter']/fixedBillGiverDefs</xpath>
+      <value><li>TM_AA_Smelter</li></value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/WorkGiverDef[defName='DoBillsMachiningTable']/fixedBillGiverDefs[not(li='TM_AA_MachiningTable')]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/WorkGiverDef[defName='DoBillsMachiningTable']/fixedBillGiverDefs</xpath>
+      <value><li>TM_AA_MachiningTable</li></value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/WorkGiverDef[defName='DoBillsCremate']/fixedBillGiverDefs[not(li='TM_AA_Crematorium')]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/WorkGiverDef[defName='DoBillsCremate']/fixedBillGiverDefs</xpath>
+      <value><li>TM_AA_Crematorium</li></value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/WorkGiverDef[defName='DoBillsRefinery']/fixedBillGiverDefs[not(li='TM_AA_Refinery')]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/WorkGiverDef[defName='DoBillsRefinery']/fixedBillGiverDefs</xpath>
+      <value><li>TM_AA_Refinery</li></value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/WorkGiverDef[defName='DoBillsFabricationBench']/fixedBillGiverDefs[not(li='TM_AA_FabricationBench')]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/WorkGiverDef[defName='DoBillsFabricationBench']/fixedBillGiverDefs</xpath>
+      <value><li>TM_AA_FabricationBench</li></value>
+    </match>
+  </Operation>
 </Patch>

@@ -85,7 +85,6 @@
       <workTableNotInRoomRoleFactor>0.8</workTableNotInRoomRoleFactor>
     </building>
     <placeWorkers>
-      <li>PlaceWorker_ShowFacilitiesConnections</li>
       <li>PlaceWorker_PreventInteractionSpotOverlap</li>
     </placeWorkers>
   </ThingDef>
@@ -139,6 +138,9 @@
         <standbyDrainFraction>0.12</standbyDrainFraction>
       </li>
     </comps>
+    <placeWorkers>
+      <li>PlaceWorker_ShowFacilitiesConnections</li>
+    </placeWorkers>
     <researchPrerequisites>
       <li>TM_AetherEngineering</li>
       <li>Smithing</li>
@@ -328,6 +330,9 @@
         <standbyDrainFraction>0.12</standbyDrainFraction>
       </li>
     </comps>
+    <placeWorkers>
+      <li>PlaceWorker_ShowFacilitiesConnections</li>
+    </placeWorkers>
     <researchPrerequisites>
       <li>TM_AetherEngineering</li>
       <li>Machining</li>
@@ -875,6 +880,9 @@
         <standbyDrainFraction>0.12</standbyDrainFraction>
       </li>
     </comps>
+    <placeWorkers>
+      <li>PlaceWorker_ShowFacilitiesConnections</li>
+    </placeWorkers>
     <researchPrerequisites>
       <li>TM_AetherEngineering</li>
       <li>Fabrication</li>
