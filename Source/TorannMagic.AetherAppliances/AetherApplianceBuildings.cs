@@ -144,6 +144,17 @@ namespace TorannMagic.AetherAppliances
         {
             base.PostSpawnSetup(respawningAfterLoad);
             aetherComp = parent.GetComp<CompAetherConsumer>();
+            SyncPowerOn();
+        }
+
+        private void SyncPowerOn()
+        {
+            aetherComp ??= parent.GetComp<CompAetherConsumer>();
+            bool shouldProduce = DesiredPowerOutput > 0.01f;
+            if (PowerOn != shouldProduce)
+            {
+                PowerOn = shouldProduce;
+            }
         }
 
         protected override float DesiredPowerOutput
@@ -160,12 +171,10 @@ namespace TorannMagic.AetherAppliances
         public override void CompTick()
         {
             base.CompTick();
-            // Keep PowerOn synchronized with Aether pressure so power grid sees clean output.
-            aetherComp ??= parent.GetComp<CompAetherConsumer>();
-            bool shouldProduce = DesiredPowerOutput > 0.01f;
-            if (PowerOn != shouldProduce)
+            // Keep PowerOn synchronized with Aether pressure on a 60-tick interval instead of every tick.
+            if (parent != null && parent.IsHashIntervalTick(60))
             {
-                PowerOn = shouldProduce;
+                SyncPowerOn();
             }
         }
     }
