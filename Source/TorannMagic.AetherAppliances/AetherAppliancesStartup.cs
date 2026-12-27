@@ -60,6 +60,8 @@ namespace TorannMagic.AetherAppliances
             var harmony = new Harmony("huginn.rwom.aetherappliances");
             harmony.PatchAll(typeof(AetherAppliancesStartup).Assembly);
             AetherSaveStorageCompat.TryPatch(harmony);
+            AetherRecipeMirror.MirrorAll();
+            LongEventHandler.ExecuteWhenFinished(AetherRecipeMirror.MirrorAll);
         }
     }
 
