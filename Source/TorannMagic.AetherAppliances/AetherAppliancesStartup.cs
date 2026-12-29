@@ -65,6 +65,19 @@ namespace TorannMagic.AetherAppliances
         }
     }
 
+    [HarmonyPatch(typeof(CompTempControl), nameof(CompTempControl.CompInspectStringExtra))]
+    public static class Patch_CompTempControl_TrimWhitespace
+    {
+        public static void Postfix(CompTempControl __instance, ref string __result)
+        {
+            if (__instance?.parent is Building_AetherCooler || __instance?.parent is Building_AetherHeater)
+            {
+                if (!string.IsNullOrEmpty(__result))
+                    __result = __result.TrimEnd();
+            }
+        }
+    }
+
     [HarmonyPatch(typeof(Building_WorkTable), nameof(Building_WorkTable.CurrentlyUsableForBills))]
     public static class Patch_WorkTable_CurrentlyUsableForBills
     {
