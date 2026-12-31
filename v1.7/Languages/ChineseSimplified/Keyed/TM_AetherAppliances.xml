@@ -11,4 +11,12 @@
   <TM_AA_Imp_Necrotic>死灵瘴气：85% 效率，+10% 消耗，泄漏瘴气。</TM_AA_Imp_Necrotic>
   <TM_AA_Imp_NecroticCrem>死灵瘴气：140% 火化速度，+10% 消耗，泄漏瘴气。</TM_AA_Imp_NecroticCrem>
   <TM_AA_Imp_Void>虚空迷雾：115% 效率，+20% 消耗，泄漏虚空迷雾。</TM_AA_Imp_Void>
+  <TM_AA_Imp_Fire>火焰以太：125% 效率，+5% 消耗，暖橙光辉。</TM_AA_Imp_Fire>
+  <TM_AA_Imp_Frost>冰霜以太：120% 效率，-10% 消耗，冰蓝光辉。</TM_AA_Imp_Frost>
+  <TM_AA_Imp_Lightning>闪电以太：130% 效率，+15% 消耗，轻微过载风险。</TM_AA_Imp_Lightning>
+  <TM_AA_Imp_Gale>疾风以太：105% 效率，-20% 消耗，轻盈光辉。</TM_AA_Imp_Gale>
+  <TM_AA_OverdriveLabel>超频</TM_AA_OverdriveLabel>
+  <TM_AA_OverdriveDesc>将发电机输出提升35%（以太消耗+40%），每次脉冲有6%概率泄漏狂野涌动。</TM_AA_OverdriveDesc>
+  <TM_AA_OverdriveActive>超频：开启（+35% 输出，+40% 消耗，6% 泄漏风险）</TM_AA_OverdriveActive>
+  <TM_AA_OverdriveSpark>以太发电机在超频时泄漏了狂野涌动！</TM_AA_OverdriveSpark>
 </LanguageData>

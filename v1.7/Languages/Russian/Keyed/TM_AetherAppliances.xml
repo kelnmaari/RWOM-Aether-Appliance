@@ -11,4 +11,12 @@
   <TM_AA_Imp_Necrotic>Некротические миазмы: 85% эффективность, +10% расход, утечка миазм.</TM_AA_Imp_Necrotic>
   <TM_AA_Imp_NecroticCrem>Некротические миазмы: 140% скорость кремации, +10% расход, утечка миазм.</TM_AA_Imp_NecroticCrem>
   <TM_AA_Imp_Void>Дымка Пустоты: 115% эффективность, +20% расход, утечка дымки.</TM_AA_Imp_Void>
+  <TM_AA_Imp_Fire>Эфир огня: 125% эффективность, +5% расход, тёплое свечение.</TM_AA_Imp_Fire>
+  <TM_AA_Imp_Frost>Эфир льда: 120% эффективность, -10% расход, ледяное свечение.</TM_AA_Imp_Frost>
+  <TM_AA_Imp_Lightning>Эфир молнии: 130% эффективность, +15% расход, лёгкий риск перегрузки.</TM_AA_Imp_Lightning>
+  <TM_AA_Imp_Gale>Эфир бури: 105% эффективность, -20% расход, воздушное свечение.</TM_AA_Imp_Gale>
+  <TM_AA_OverdriveLabel>Форсаж</TM_AA_OverdriveLabel>
+  <TM_AA_OverdriveDesc>Повышает выработку генератора на +35% при +40% расходе эфира, с шансом 6% за импульс выпустить Дикий эфир.</TM_AA_OverdriveDesc>
+  <TM_AA_OverdriveActive>Форсаж: ВКЛ (+35% мощность, +40% расход, 6% риск утечки)</TM_AA_OverdriveActive>
+  <TM_AA_OverdriveSpark>Эфирный генератор выбросил Дикий эфир на форсаже!</TM_AA_OverdriveSpark>
 </LanguageData>

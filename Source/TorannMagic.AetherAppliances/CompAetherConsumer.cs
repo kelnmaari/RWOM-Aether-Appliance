@@ -45,10 +45,16 @@ namespace TorannMagic.AetherAppliances
         private int lastGlowerSlot = -99;
         private CompGlower cachedGlower;
         private CompSchedule cachedSchedule;
+        private float externalDrainMultiplier = 1f;
 
         public CompProperties_AetherConsumer Props => (CompProperties_AetherConsumer)props;
         public float BufferedUnits => bufferedUnits;
         public int ActiveImpuritySlot => activeImpuritySlot;
+        public float ExternalDrainMultiplier
+        {
+            get => externalDrainMultiplier;
+            set => externalDrainMultiplier = Mathf.Clamp(value, 0.25f, 3f);
+        }
         public AetherImpurityEffect CurrentEffect => AetherImpurityProfile.Get(activeImpuritySlot);
         public float CurrentEfficiency => CurrentEffect.GetEfficiency(Props.isCrematorium);
 
@@ -181,7 +187,7 @@ namespace TorannMagic.AetherAppliances
             if (operating)
             {
                 AetherImpurityEffect eff = CurrentEffect;
-                float drainRate = Props.baseDrainPerSecond * (highLoad ? 1f : Props.standbyDrainFraction) * eff.DrainMult;
+                float drainRate = Props.baseDrainPerSecond * (highLoad ? 1f : Props.standbyDrainFraction) * eff.DrainMult * externalDrainMultiplier;
                 float drain = drainRate * seconds;
                 bufferedUnits = Mathf.Max(0f, bufferedUnits - drain);
                 if (bufferedUnits <= 0.001f)

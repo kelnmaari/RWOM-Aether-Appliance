@@ -139,11 +139,37 @@ namespace TorannMagic.AetherAppliances
     public class CompPowerPlantAether : CompPowerPlant
     {
         private CompAetherConsumer aetherComp;
+        private bool overdrive;
+        private int overdrivePulseAccum;
+
+        public bool Overdrive => overdrive;
+
+        public void SetOverdrive(bool active)
+        {
+            overdrive = active;
+            SyncOverdriveDrain();
+            SyncPowerOn();
+        }
+
+        private void SyncOverdriveDrain()
+        {
+            aetherComp ??= parent?.GetComp<CompAetherConsumer>();
+            if (aetherComp != null)
+                aetherComp.ExternalDrainMultiplier = overdrive ? 1.40f : 1f;
+        }
+
+        public override void PostExposeData()
+        {
+            base.PostExposeData();
+            Scribe_Values.Look(ref overdrive, "TM_aa_overdrive", false);
+            Scribe_Values.Look(ref overdrivePulseAccum, "TM_aa_overdrivePulse", 0);
+        }
 
         public override void PostSpawnSetup(bool respawningAfterLoad)
         {
             base.PostSpawnSetup(respawningAfterLoad);
             aetherComp = parent.GetComp<CompAetherConsumer>();
+            SyncOverdriveDrain();
             SyncPowerOn();
         }
 
@@ -164,7 +190,8 @@ namespace TorannMagic.AetherAppliances
                 if (!AetherFlowToggleUtility.IsEnabled) return 0f;
                 aetherComp ??= parent.GetComp<CompAetherConsumer>();
                 if (aetherComp == null || !aetherComp.IsOperatingNow) return 0f;
-                return (-Props.PowerConsumption) * aetherComp.CurrentEfficiency;
+                float mult = overdrive ? 1.35f : 1f;
+                return (-Props.PowerConsumption) * aetherComp.CurrentEfficiency * mult;
             }
         }
 
@@ -174,8 +201,48 @@ namespace TorannMagic.AetherAppliances
             // Keep PowerOn synchronized with Aether pressure on a 60-tick interval instead of every tick.
             if (parent != null && parent.IsHashIntervalTick(60))
             {
+                SyncOverdriveDrain();
                 SyncPowerOn();
+                if (overdrive && PowerOn && parent.Spawned && parent.Map != null)
+                {
+                    overdrivePulseAccum += 60;
+                    if (overdrivePulseAccum >= 500)
+                    {
+                        overdrivePulseAccum = 0;
+                        if (Rand.Chance(0.06f))
+                        {
+                            var solver = MapComponent_AetherFlow.For(parent.Map)?.Solver;
+                            if (solver != null && solver.InBounds(parent.Position.x, parent.Position.z))
+                            {
+                                solver.AddImpurityImmediate(solver.CellToIndex(parent.Position.x, parent.Position.z), TMAetherImpurityRegistry.SlotWildSurge, 0.20f);
+                            }
+                            FleckMaker.ThrowMicroSparks(parent.DrawPos, parent.Map);
+                            Messages.Message("TM_AA_OverdriveSpark".Translate(), parent, MessageTypeDefOf.NegativeEvent, false);
+                        }
+                    }
+                }
             }
+        }
+
+        public override System.Collections.Generic.IEnumerable<Gizmo> CompGetGizmosExtra()
+        {
+            foreach (var g in base.CompGetGizmosExtra()) yield return g;
+            yield return new Command_Toggle
+            {
+                defaultLabel = "TM_AA_OverdriveLabel".Translate(),
+                defaultDesc = "TM_AA_OverdriveDesc".Translate(),
+                icon = TexCommand.DesirePower,
+                isActive = () => overdrive,
+                toggleAction = () => SetOverdrive(!overdrive)
+            };
+        }
+
+        public override string CompInspectStringExtra()
+        {
+            string baseStr = base.CompInspectStringExtra();
+            if (!overdrive) return baseStr;
+            string line = "TM_AA_OverdriveActive".Translate();
+            return string.IsNullOrEmpty(baseStr) ? line : baseStr + "\n" + line;
         }
     }
 }

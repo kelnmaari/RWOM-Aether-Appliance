@@ -11,4 +11,12 @@
   <TM_AA_Imp_Necrotic>Nekrotik Miazma: %85 verimlilik, +%10 tüketim, miazma sızdırır.</TM_AA_Imp_Necrotic>
   <TM_AA_Imp_NecroticCrem>Nekrotik Miazma: %140 yakma hızı, +%10 tüketim, miazma sızdırır.</TM_AA_Imp_NecroticCrem>
   <TM_AA_Imp_Void>Hiçlik Sisi: %115 verimlilik, +%20 tüketim, hiçlik sisi sızdırır.</TM_AA_Imp_Void>
+  <TM_AA_Imp_Fire>Ateş Eteri: %125 verim, +%5 tüketim, sıcak turuncu ışıma.</TM_AA_Imp_Fire>
+  <TM_AA_Imp_Frost>Buz Eteri: %120 verim, -%10 tüketim, buz mavisi ışıma.</TM_AA_Imp_Frost>
+  <TM_AA_Imp_Lightning>Yıldırım Eteri: %130 verim, +%15 tüketim, hafif aşırı yük riski.</TM_AA_Imp_Lightning>
+  <TM_AA_Imp_Gale>Fırtına Eteri: %105 verim, -%20 tüketim, ferah ışıma.</TM_AA_Imp_Gale>
+  <TM_AA_OverdriveLabel>Aşırı güç</TM_AA_OverdriveLabel>
+  <TM_AA_OverdriveDesc>Jeneratör çıkışını +%35 artırır (+%40 tüketim), her darbede %6 Vahşi Dalga sızıntı riski.</TM_AA_OverdriveDesc>
+  <TM_AA_OverdriveActive>Aşırı güç: AÇIK (+%35 çıkış, +%40 tüketim, %6 sızıntı)</TM_AA_OverdriveActive>
+  <TM_AA_OverdriveSpark>Eter Jeneratörü aşırı güçte Vahşi Dalga sızdırdı!</TM_AA_OverdriveSpark>
 </LanguageData>

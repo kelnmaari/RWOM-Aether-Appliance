@@ -11,4 +11,12 @@
   <TM_AA_Imp_Necrotic>Necrotic Miasma: 85% efficiency, +10% drain, leaks miasma.</TM_AA_Imp_Necrotic>
   <TM_AA_Imp_NecroticCrem>Necrotic Miasma: 140% cremation speed, +10% drain, leaks miasma.</TM_AA_Imp_NecroticCrem>
   <TM_AA_Imp_Void>Void Haze: 115% efficiency, +20% drain, leaks void haze.</TM_AA_Imp_Void>
+  <TM_AA_Imp_Fire>Fire Aether: 125% efficiency, +5% drain, warm orange glow.</TM_AA_Imp_Fire>
+  <TM_AA_Imp_Frost>Frost Aether: 120% efficiency, -10% drain, icy glow.</TM_AA_Imp_Frost>
+  <TM_AA_Imp_Lightning>Lightning Aether: 130% efficiency, +15% drain, light overload risk.</TM_AA_Imp_Lightning>
+  <TM_AA_Imp_Gale>Gale Aether: 105% efficiency, -20% drain, airy glow.</TM_AA_Imp_Gale>
+  <TM_AA_OverdriveLabel>Overdrive</TM_AA_OverdriveLabel>
+  <TM_AA_OverdriveDesc>Boosts generator output by +35% at +40% Aether drain, with a 6% chance per pulse to leak Wild Surge.</TM_AA_OverdriveDesc>
+  <TM_AA_OverdriveActive>Overdrive: ON (+35% output, +40% drain, 6% Wild leak)</TM_AA_OverdriveActive>
+  <TM_AA_OverdriveSpark>Aether Generator vented Wild Surge during overdrive!</TM_AA_OverdriveSpark>
 </LanguageData>

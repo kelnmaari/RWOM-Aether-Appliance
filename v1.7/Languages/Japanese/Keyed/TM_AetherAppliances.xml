@@ -11,4 +11,12 @@
   <TM_AA_Imp_Necrotic>死霊瘴気: 効率 85%、消費 +10%、瘴気を漏出。</TM_AA_Imp_Necrotic>
   <TM_AA_Imp_NecroticCrem>死霊瘴気: 火葬速度 140%、消費 +10%、瘴気を漏出。</TM_AA_Imp_NecroticCrem>
   <TM_AA_Imp_Void>虚空霞: 効率 115%、消費 +20%、虚空霞を漏出。</TM_AA_Imp_Void>
+  <TM_AA_Imp_Fire>火のエーテル：効率125%、消費+5%、暖かな橙色の光。</TM_AA_Imp_Fire>
+  <TM_AA_Imp_Frost>氷のエーテル：効率120%、消費-10%、氷青色の光。</TM_AA_Imp_Frost>
+  <TM_AA_Imp_Lightning>雷のエーテル：効率130%、消費+15%、軽微な過負荷リスク。</TM_AA_Imp_Lightning>
+  <TM_AA_Imp_Gale>風のエーテル：効率105%、消費-20%、淡い緑銀色の光。</TM_AA_Imp_Gale>
+  <TM_AA_OverdriveLabel>オーバードライブ</TM_AA_OverdriveLabel>
+  <TM_AA_OverdriveDesc>出力を+35%強化（消費+40%）。パルスごとに6%で暴走エーテルが漏出する。</TM_AA_OverdriveDesc>
+  <TM_AA_OverdriveActive>オーバードライブ：オン（+35%出力・+40%消費・6%漏出）</TM_AA_OverdriveActive>
+  <TM_AA_OverdriveSpark>エーテル発電機がオーバードライブ中に暴走エーテルを漏らした！</TM_AA_OverdriveSpark>
 </LanguageData>

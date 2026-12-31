@@ -11,4 +11,12 @@
   <TM_AA_Imp_Necrotic>Некротичні міазми: 85% ефективність, +10% витрати, витік міазм.</TM_AA_Imp_Necrotic>
   <TM_AA_Imp_NecroticCrem>Некротичні міазми: 140% швидкість кремації, +10% витрати, витік міазм.</TM_AA_Imp_NecroticCrem>
   <TM_AA_Imp_Void>Серпанок Порожнечі: 115% ефективність, +20% витрати, витік серпанку.</TM_AA_Imp_Void>
+  <TM_AA_Imp_Fire>Ефір вогню: 125% ефективність, +5% витрата, тепле сяйво.</TM_AA_Imp_Fire>
+  <TM_AA_Imp_Frost>Ефір льоду: 120% ефективність, -10% витрата, крижане сяйво.</TM_AA_Imp_Frost>
+  <TM_AA_Imp_Lightning>Ефір блискавки: 130% ефективність, +15% витрата, легкий ризик перевантаження.</TM_AA_Imp_Lightning>
+  <TM_AA_Imp_Gale>Ефір бурі: 105% ефективність, -20% витрата, повітряне сяйво.</TM_AA_Imp_Gale>
+  <TM_AA_OverdriveLabel>Форсаж</TM_AA_OverdriveLabel>
+  <TM_AA_OverdriveDesc>Підвищує виробіток генератора на +35% при +40% витраті ефіру, з шансом 6% за імпульс випустити Дикий ефір.</TM_AA_OverdriveDesc>
+  <TM_AA_OverdriveActive>Форсаж: УВІМК (+35% потужність, +40% витрата, 6% ризик витоку)</TM_AA_OverdriveActive>
+  <TM_AA_OverdriveSpark>Ефірний генератор викинув Дикий ефір на форсажі!</TM_AA_OverdriveSpark>
 </LanguageData>

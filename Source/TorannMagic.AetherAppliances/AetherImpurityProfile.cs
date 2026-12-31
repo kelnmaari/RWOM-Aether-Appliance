@@ -82,28 +82,92 @@ namespace TorannMagic.AetherAppliances
             ambientEmissionPerPulse: 0.035f,
             wildOverloadChancePerPulse: 0f);
 
+        private static readonly AetherImpurityEffect Fire = new AetherImpurityEffect(
+            slot: -1,
+            efficiencyMult: 1.25f,
+            crematoriumEfficiencyMult: 1.35f,
+            drainMult: 1.05f,
+            glowColor: new Color(1.00f, 0.56f, 0.22f),
+            ambientEmissionPerPulse: 0.015f,
+            wildOverloadChancePerPulse: 0f);
+
+        private static readonly AetherImpurityEffect Frost = new AetherImpurityEffect(
+            slot: -1,
+            efficiencyMult: 1.20f,
+            crematoriumEfficiencyMult: 0.90f,
+            drainMult: 0.90f,
+            glowColor: new Color(0.58f, 0.88f, 1.00f),
+            ambientEmissionPerPulse: 0.012f,
+            wildOverloadChancePerPulse: 0f);
+
+        private static readonly AetherImpurityEffect Lightning = new AetherImpurityEffect(
+            slot: -1,
+            efficiencyMult: 1.30f,
+            crematoriumEfficiencyMult: 1.25f,
+            drainMult: 1.15f,
+            glowColor: new Color(0.62f, 0.95f, 1.00f),
+            ambientEmissionPerPulse: 0.020f,
+            wildOverloadChancePerPulse: 0.04f);
+
+        private static readonly AetherImpurityEffect Gale = new AetherImpurityEffect(
+            slot: -1,
+            efficiencyMult: 1.05f,
+            crematoriumEfficiencyMult: 1.05f,
+            drainMult: 0.80f,
+            glowColor: new Color(0.74f, 0.96f, 0.86f),
+            ambientEmissionPerPulse: 0.010f,
+            wildOverloadChancePerPulse: 0f);
+
+        private static AetherImpurityEffect WithSlot(AetherImpurityEffect template, int slot) =>
+            new AetherImpurityEffect(
+                slot,
+                template.EfficiencyMult,
+                template.CrematoriumEfficiencyMult,
+                template.DrainMult,
+                template.GlowColor,
+                template.AmbientEmissionPerPulse,
+                template.WildOverloadChancePerPulse);
+
         public static AetherImpurityEffect Get(int impuritySlot)
         {
-            return impuritySlot switch
+            if (impuritySlot < 0) return Pure;
+            switch (impuritySlot)
             {
-                0 => Necrotic,
-                1 => Wild,
-                2 => Anima,
-                3 => Void,
-                _ => Pure
-            };
+                case 0: return Necrotic;
+                case 1: return Wild;
+                case 2: return Anima;
+                case 3: return Void;
+            }
+            if (impuritySlot == TMAetherImpurityRegistry.GetSlotIndex("TM_EA_Impurity_Fire"))
+                return WithSlot(Fire, impuritySlot);
+            if (impuritySlot == TMAetherImpurityRegistry.GetSlotIndex("TM_EA_Impurity_Frost"))
+                return WithSlot(Frost, impuritySlot);
+            if (impuritySlot == TMAetherImpurityRegistry.GetSlotIndex("TM_EA_Impurity_Lightning"))
+                return WithSlot(Lightning, impuritySlot);
+            if (impuritySlot == TMAetherImpurityRegistry.GetSlotIndex("TM_EA_Impurity_Gale"))
+                return WithSlot(Gale, impuritySlot);
+            return Pure;
         }
 
         public static string DescribeTraitKey(int impuritySlot, bool isCrematorium)
         {
-            return impuritySlot switch
+            if (impuritySlot < 0) return "TM_AA_Imp_Pure";
+            switch (impuritySlot)
             {
-                0 => isCrematorium ? "TM_AA_Imp_NecroticCrem" : "TM_AA_Imp_Necrotic",
-                1 => "TM_AA_Imp_Wild",
-                2 => "TM_AA_Imp_Anima",
-                3 => "TM_AA_Imp_Void",
-                _ => "TM_AA_Imp_Pure"
-            };
+                case 0: return isCrematorium ? "TM_AA_Imp_NecroticCrem" : "TM_AA_Imp_Necrotic";
+                case 1: return "TM_AA_Imp_Wild";
+                case 2: return "TM_AA_Imp_Anima";
+                case 3: return "TM_AA_Imp_Void";
+            }
+            if (impuritySlot == TMAetherImpurityRegistry.GetSlotIndex("TM_EA_Impurity_Fire"))
+                return "TM_AA_Imp_Fire";
+            if (impuritySlot == TMAetherImpurityRegistry.GetSlotIndex("TM_EA_Impurity_Frost"))
+                return "TM_AA_Imp_Frost";
+            if (impuritySlot == TMAetherImpurityRegistry.GetSlotIndex("TM_EA_Impurity_Lightning"))
+                return "TM_AA_Imp_Lightning";
+            if (impuritySlot == TMAetherImpurityRegistry.GetSlotIndex("TM_EA_Impurity_Gale"))
+                return "TM_AA_Imp_Gale";
+            return "TM_AA_Imp_Pure";
         }
     }
 }

@@ -458,6 +458,7 @@
     <graphicData>
       <texPath>Buildings/AetherAppliances/AetherStandingLamp</texPath>
       <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated>
       <drawSize>(0.9,0.9)</drawSize>
       <damageData>
         <rect>(0.2,0.2,0.6,0.6)</rect>
@@ -565,6 +566,7 @@
     <graphicData>
       <texPath>Buildings/AetherAppliances/AetherFloodLight</texPath>
       <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated>
       <drawSize>(1.1,1.1)</drawSize>
     </graphicData>
     <altitudeLayer>Building</altitudeLayer>
@@ -608,6 +610,7 @@
     <graphicData>
       <texPath>Buildings/AetherAppliances/AetherSunLamp</texPath>
       <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated>
       <drawSize>(1.1,1.1)</drawSize>
     </graphicData>
     <altitudeLayer>Building</altitudeLayer>
@@ -661,6 +664,7 @@
       <texPath>Buildings/AetherAppliances/AetherHeater</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>(1.0,1.0)</drawSize>
+      <drawRotated>false</drawRotated>
     </graphicData>
     <altitudeLayer>Building</altitudeLayer>
     <passability>PassThroughOnly</passability>
@@ -778,6 +782,7 @@
       <texPath>Buildings/AetherAppliances/AetherGenerator</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>(2.3,2.3)</drawSize>
+      <drawRotated>false</drawRotated>
       <damageData>
         <cornerTL>Damage/Corner</cornerTL>
         <cornerTR>Damage/Corner</cornerTR>
@@ -785,6 +790,7 @@
         <cornerBR>Damage/Corner</cornerBR>
       </damageData>
     </graphicData>
+    <rotatable>false</rotatable>
     <altitudeLayer>Building</altitudeLayer>
     <passability>PassThroughOnly</passability>
     <pathCost>50</pathCost>
@@ -974,6 +980,7 @@
     <graphicData>
       <texPath>Buildings/AetherAppliances/AetherMultiAnalyzer</texPath>
       <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated>
       <drawSize>(2.1,2.1)</drawSize>
       <damageData>
         <cornerTL>Damage/Corner</cornerTL>
@@ -1040,6 +1047,7 @@
     <graphicData>
       <texPath>Buildings/AetherAppliances/AetherShipLandingBeacon</texPath>
       <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated>
       <drawSize>(1.05,1.05)</drawSize>
     </graphicData>
     <altitudeLayer>Building</altitudeLayer>
@@ -1091,6 +1099,7 @@
     <graphicData>
       <texPath>Buildings/AetherAppliances/AetherPonderingOrb</texPath>
       <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated>
       <drawSize>(1.15,1.15)</drawSize>
     </graphicData>
     <altitudeLayer>Building</altitudeLayer>
@@ -1153,6 +1162,7 @@
     <graphicData>
       <texPath>Buildings/AetherAppliances/AetherGroundPenetratingScanner</texPath>
       <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated>
       <drawSize>(3.2,3.2)</drawSize>
       <damageData>
         <cornerTL>Damage/Corner</cornerTL>
@@ -1224,6 +1234,7 @@
     <graphicData>
       <texPath>Buildings/AetherAppliances/AetherLongRangeMineralScanner</texPath>
       <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated>
       <drawSize>(3.2,3.2)</drawSize>
       <damageData>
         <cornerTL>Damage/Corner</cornerTL>
@@ -1295,6 +1306,7 @@
     <graphicData>
       <texPath>Buildings/AetherAppliances/AetherDeepDrill</texPath>
       <graphicClass>Graphic_Single</graphicClass>
+      <drawRotated>false</drawRotated>
       <drawSize>(1.2,1.2)</drawSize>
     </graphicData>
     <size>(1,1)</size>

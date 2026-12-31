@@ -11,4 +11,12 @@
   <TM_AA_Imp_Necrotic>Miasma necrótico: 85% eficiencia, +10% consumo, fuga de miasma.</TM_AA_Imp_Necrotic>
   <TM_AA_Imp_NecroticCrem>Miasma necrótico: 140% velocidad de cremación, +10% consumo, fuga de miasma.</TM_AA_Imp_NecroticCrem>
   <TM_AA_Imp_Void>Bruma del vacío: 115% eficiencia, +20% consumo, fuga de bruma del vacío.</TM_AA_Imp_Void>
+  <TM_AA_Imp_Fire>Éter de fuego: 125% eficiencia, +5% consumo, brillo naranja.</TM_AA_Imp_Fire>
+  <TM_AA_Imp_Frost>Éter de escarcha: 120% eficiencia, -10% consumo, brillo helado.</TM_AA_Imp_Frost>
+  <TM_AA_Imp_Lightning>Éter de rayo: 130% eficiencia, +15% consumo, leve riesgo de sobrecarga.</TM_AA_Imp_Lightning>
+  <TM_AA_Imp_Gale>Éter de vendaval: 105% eficiencia, -20% consumo, brillo ligero.</TM_AA_Imp_Gale>
+  <TM_AA_OverdriveLabel>Sobremarcha</TM_AA_OverdriveLabel>
+  <TM_AA_OverdriveDesc>Aumenta la salida un +35% (+40% consumo) con 6% de probabilidad por pulso de fuga salvaje.</TM_AA_OverdriveDesc>
+  <TM_AA_OverdriveActive>Sobremarcha: ACTIVA (+35% salida, +40% consumo, 6% fuga)</TM_AA_OverdriveActive>
+  <TM_AA_OverdriveSpark>¡El generador liberó Éter Salvaje durante la sobremarcha!</TM_AA_OverdriveSpark>
 </LanguageData>
